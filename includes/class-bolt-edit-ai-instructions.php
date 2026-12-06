@@ -31,14 +31,14 @@ final class Bolt_Edit_AI_Instructions {
 				'problem'     => __( 'AI often hard-codes the text and images in the templates, so a client cannot change anything without a developer.', 'bolt-edit' ),
 				'lead'        => __( 'The agent starts from your idea or from your own HTML template, builds the theme, and hands all static content to Bolt Edit. You and your clients then edit text, buttons and images right on the website. The site keeps working, and shows its content, even when the plugin is switched off.', 'bolt-edit' ),
 				'placeholder' => __( 'Example: Make every heading, text and button editable, also in the footer.', 'bolt-edit' ),
-				'headings'    => array( 'Role', 'Choose the starting path', 'Bolt Edit theme compatibility contract', 'Bolt Edit v2 client workflow', 'Hidden states for editors', 'Required safe theme integration', 'Content continuity', 'Non-negotiable rules', 'Decide who owns content before writing code', 'Bolt Edit-owned content' ),
+				'headings'    => array( 'Role', 'Choose the starting path', 'Site functionality outside the theme', 'Bolt Edit theme compatibility contract', 'Bolt Edit v2 client workflow', 'Hidden states for editors', 'Required safe theme integration', 'Content continuity', 'Non-negotiable rules', 'Decide who owns content before writing code', 'Bolt Edit-owned content' ),
 			),
 			'templates'   => array(
 				'title'       => __( 'Templates', 'bolt-edit' ),
 				'problem'     => __( 'Agents often paste the header and footer into every page, or forget the 404, search and blog templates. Those then fall back to the plain WordPress look.', 'bolt-edit' ),
-				'lead'        => __( 'One shared header and footer for the whole site, repeated sections in one file, and a 404, search and blog template in your design.', 'bolt-edit' ),
+				'lead'        => __( 'One shared header and footer for the whole site, repeated sections in one file, components for designs that repeat (like a team card), and a 404, search and blog template in your design.', 'bolt-edit' ),
 				'placeholder' => __( 'Example: Always add a simple landing page template without a menu.', 'bolt-edit' ),
-				'headings'    => array( 'Shared parts: header, footer and repeated sections', 'Templates beyond the pages' ),
+				'headings'    => array( 'Shared parts and components', 'Templates beyond the pages' ),
 			),
 			'structure'   => array(
 				'title'       => __( 'Pages and site basics', 'bolt-edit' ),
@@ -50,9 +50,9 @@ final class Bolt_Edit_AI_Instructions {
 			'content'     => array(
 				'title'       => __( 'Content and images', 'bolt-edit' ),
 				'problem'     => __( 'Hard-coded text and images can only be changed by a developer, and some content, like products, already belongs to another plugin.', 'bolt-edit' ),
-				'lead'        => __( 'Every text and image on the page becomes editable on the front end. Images go into the Media Library in a fixed frame, so replacing a photo never breaks the layout. Content from plugins like ACF or WooCommerce stays where it is. Images come from your own files, free Pexels and Unsplash photos, or the image model of your AI.', 'bolt-edit' ),
+				'lead'        => __( 'Every text and image on the page becomes editable on the front end. Images go into the Media Library in a fixed frame, so replacing a photo never breaks the layout. Content from plugins like ACF or WooCommerce stays where it is. Images come from your own files, free Pexels and Unsplash photos, or the image model of your AI. Only when you ask for it, the agent builds pages your client puts together from predefined sections, using ACF Pro or Secure Custom Fields. Custom fields built by hand get a clean edit screen: aligned fields, one input height and real repeaters.', 'bolt-edit' ),
 				'placeholder' => __( 'Example: Keep button labels under 30 characters.', 'bolt-edit' ),
-				'headings'    => array( 'Avoid conflicts with WordPress UI on the frontend', 'Required image workflow', 'Managed content from other providers', 'Content in the block editor (Gutenberg)' ),
+				'headings'    => array( 'Avoid conflicts with WordPress UI on the frontend', 'Required image workflow', 'Managed content from other providers', 'Flexible sections (only on request)', 'Content in the block editor (Gutenberg)', 'Custom fields on the edit screen' ),
 			),
 			'design'      => array(
 				'title'       => __( 'Design system', 'bolt-edit' ),
@@ -85,18 +85,8 @@ final class Bolt_Edit_AI_Instructions {
 			),
 			'seo'         => array(
 				'title'       => __( 'SEO', 'bolt-edit' ),
-				'problem'     => __( 'Bolt Edit pages keep their content in the theme, so SEO plugins like Yoast and Rank Math see an empty page. Google does not mind, but those plugins do.', 'bolt-edit' ),
-				'lead'        => __( 'The agent first checks whether your site already has an SEO plugin, then follows one of two paths. Either way, every page gets one main heading and every image gets alt text.', 'bolt-edit' ),
-				'paths'       => array(
-					'A' => array(
-						'title' => __( 'You have an SEO plugin', 'bolt-edit' ),
-						'text'  => __( 'The plugin owns your titles, descriptions and sitemap. The agent only gives it the text of your pages, so its content checks work, and it prints no SEO tags itself.', 'bolt-edit' ),
-					),
-					'B' => array(
-						'title' => __( 'You have no SEO plugin', 'bolt-edit' ),
-						'text'  => __( 'Bolt Edit adds an SEO box to every page and post with a title and a meta description. The agent fills it in from the real page content.', 'bolt-edit' ),
-					),
-				),
+				'problem'     => __( 'Bolt Edit pages keep their content in the theme, so the content checks of SEO plugins like Yoast, Rank Math and SEOPress see an empty page. Google does not mind, but those plugins do.', 'bolt-edit' ),
+				'lead'        => __( 'Your SEO plugin does the SEO. The agent does not choose or install one for you, so you can add the one you like whenever you want. It builds the theme so any SEO plugin can take over, also one you install later. Bolt Edit gives Yoast, Rank Math and SEOPress the text of your real pages, so their checks work. Every page gets one main heading and every image gets alt text.', 'bolt-edit' ),
 				'placeholder' => __( 'Example: Write SEO titles in Dutch and keep them under 55 characters.', 'bolt-edit' ),
 				'headings'    => array( 'SEO' ),
 			),
@@ -106,6 +96,14 @@ final class Bolt_Edit_AI_Instructions {
 				'lead'        => __( 'The agent runs a checklist before it calls a theme done, and follows a list of things it must never do.', 'bolt-edit' ),
 				'placeholder' => __( 'Example: Also check the site at 320 px wide.', 'bolt-edit' ),
 				'headings'    => array( 'Required checks before completing a theme change', 'Never do these things' ),
+			),
+			'migration'   => array(
+				'title'       => __( 'Migration', 'bolt-edit' ),
+				'when'        => __( 'Only when you ask your agent to convert an existing website to Bolt Edit. For a new website this tab is not used, so most people never need it.', 'bolt-edit' ),
+				'problem'     => __( 'A pagebuilder site has years of pages, plugins, forms and URLs. An agent that just starts rebuilding can break your SEO, lose a form or leave the site half switched.', 'bolt-edit' ),
+				'lead'        => __( 'The agent always builds a new theme next to the old one and starts with a plan you approve. It lists everything the site uses, keeps your old URLs working with redirects and runs a final check. Only then does it switch to the new theme and turn off the pagebuilder. Nothing is deleted, so you can always go back. It covers Elementor, Divi, Bricks and Gutenberg, and works for other pagebuilders too.', 'bolt-edit' ),
+				'placeholder' => __( 'Example: Keep the contact form plugin we use now.', 'bolt-edit' ),
+				'headings'    => array( 'Converting an existing website' ),
 			),
 		);
 	}
@@ -378,6 +376,9 @@ final class Bolt_Edit_AI_Instructions {
 							</div>
 
 							<div class="bolt-edit-ai__what">
+								<?php if ( ! empty( $section['when'] ) ) : ?>
+								<p><strong><?php esc_html_e( 'Only used for conversions:', 'bolt-edit' ); ?></strong> <?php echo esc_html( $section['when'] ); ?></p>
+								<?php endif; ?>
 								<p><strong><?php esc_html_e( 'The problem:', 'bolt-edit' ); ?></strong> <?php echo esc_html( $section['problem'] ); ?></p>
 								<p><strong><?php esc_html_e( 'The solution:', 'bolt-edit' ); ?></strong> <?php echo esc_html( $section['lead'] ); ?></p>
 								<?php if ( ! empty( $section['note'] ) ) : ?>

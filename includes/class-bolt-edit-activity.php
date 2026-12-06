@@ -170,7 +170,7 @@ final class Bolt_Edit_Activity {
 		$sql    = 'SELECT * FROM %i' . ( $where ? ' WHERE ' . implode( ' AND ', $where ) : '' ) . ' ORDER BY created_at DESC, activity_id DESC LIMIT %d';
 		$vals[] = $limit + 1;
 
-		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.NotPrepared -- Custom activity-log table; the WHERE parts are fixed strings with placeholders.
+		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.NotPrepared, PluginCheck.Security.DirectDB.UnescapedDBParameter -- Custom activity-log table; the WHERE parts are fixed strings with placeholders.
 		return $wpdb->get_results( $wpdb->prepare( $sql, $vals ) );
 	}
 

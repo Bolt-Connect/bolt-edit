@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Bolt Edit
  * Description: Frontend content editing for AI-built WordPress themes. The theme owns the design, your client edits the words and images.
- * Version: 1.2.0
+ * Version: 1.3.8
  * Plugin URI: https://boltconnect.nl
  * Update URI: https://github.com/Bolt-Connect/bolt-edit/
  * Author: Bolt Connect
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BOLT_EDIT_VERSION', '1.2.0' );
+define( 'BOLT_EDIT_VERSION', '1.3.8' );
 define( 'BOLT_EDIT_PLUGIN_FILE', __FILE__ );
 define( 'BOLT_EDIT_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BOLT_EDIT_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
@@ -44,6 +44,7 @@ require_once BOLT_EDIT_PLUGIN_PATH . 'includes/class-bolt-edit-classes.php';
 require_once BOLT_EDIT_PLUGIN_PATH . 'includes/class-bolt-edit-modal.php';
 require_once BOLT_EDIT_PLUGIN_PATH . 'includes/class-bolt-edit-comments.php';
 require_once BOLT_EDIT_PLUGIN_PATH . 'includes/class-bolt-edit-seo.php';
+require_once BOLT_EDIT_PLUGIN_PATH . 'includes/class-bolt-edit-editor-styles.php';
 require_once BOLT_EDIT_PLUGIN_PATH . 'includes/class-bolt-edit-abilities.php';
 require_once BOLT_EDIT_PLUGIN_PATH . 'includes/class-bolt-edit-ai-instructions.php';
 
@@ -82,6 +83,7 @@ Bolt_Edit_Classes::init();
 Bolt_Edit_Modal::init();
 Bolt_Edit_Comments::init();
 Bolt_Edit_SEO::init();
+Bolt_Edit_Editor_Styles::init();
 Bolt_Edit_Abilities::init();
 Bolt_Edit_AI_Instructions::init();
 

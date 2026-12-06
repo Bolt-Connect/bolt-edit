@@ -91,7 +91,7 @@ html.bolt-edit-dev-active .bolt-edit-toolbar__dev .dashicons {
 
 .bolt-edit-dev-panel {
 	position: fixed;
-	z-index: 2147482999;
+	z-index: 2147483001;
 	top: 48px;
 	right: 16px;
 	width: 340px;

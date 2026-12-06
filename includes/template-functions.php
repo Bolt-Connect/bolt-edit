@@ -250,6 +250,33 @@ if ( ! function_exists( 'bolt_edit_image' ) ) {
 		$field         = Bolt_Edit_Fields::register( 'image', $id, $args );
 		$attachment_id = $field['value'];
 
+		$is_missing = $attachment_id && ! wp_attachment_is_image( $attachment_id );
+
+		// The saved image was deleted from the Media Library. Visitors see nothing, but editors get
+		// an empty placeholder so they can still click it and choose a new image.
+		if ( $is_missing && '' !== $field['id'] && Bolt_Edit_Plugin::can_edit() ) {
+			$attrs = array(
+				'class'                        => trim( bolt_edit_internal_class_list( $args ) . ' bolt-edit-field bolt-edit-field--image bolt-edit-field--image-missing' ),
+				'src'                          => 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7',
+				'alt'                          => '',
+				'data-bolt-edit-field'         => $field['id'],
+				'data-bolt-edit-label'         => $field['schema']['label'],
+				'data-bolt-edit-type'          => 'image',
+				'data-bolt-edit-attachment-id' => '0',
+				'tabindex'                     => '-1',
+			);
+			$style = bolt_edit_internal_image_style( $args );
+			if ( $style ) {
+				$attrs['style'] = $style;
+			}
+			$html = '<img';
+			foreach ( $attrs as $name => $value ) {
+				$html .= ' ' . $name . '="' . esc_attr( $value ) . '"';
+			}
+			echo $html . ' />'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Attributes are escaped above.
+			return;
+		}
+
 		if ( ! $attachment_id || ! wp_attachment_is_image( $attachment_id ) ) {
 			// Visitors see nothing; editors get a clickable placeholder to choose an image.
 			if ( '' !== $field['id'] && Bolt_Edit_Plugin::can_edit() ) {

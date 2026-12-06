@@ -84,7 +84,9 @@ final class Bolt_Edit_Plugin {
 				$current    = pll_current_language();
 				$is_default = ! $current || pll_default_language() === $current;
 			} elseif ( has_filter( 'wpml_current_language' ) ) {
+				// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filter.
 				$current    = apply_filters( 'wpml_current_language', null );
+				// phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- WPML's own filter.
 				$is_default = ! $current || 'all' === $current || apply_filters( 'wpml_default_language', null ) === $current;
 			}
 		}

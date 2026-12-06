@@ -4,7 +4,7 @@ Tags: frontend editing, ai, custom theme, content editing, client editing
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.3.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -32,7 +32,7 @@ It is made for custom WordPress themes built by an AI coding agent such as Codex
 * **Templates:** see every template of the theme and where it is used
 * **Change log:** who changed what, where and when, with before and after
 * **Access:** choose which user roles may edit on the website
-* A simple SEO title and description box when no SEO plugin is active
+* Works with your SEO plugin: Rank Math, Yoast SEO and SEOPress get the text of your real pages for their content checks, also when you install them later
 
 **Good to know**
 
@@ -82,6 +82,20 @@ Yes. Each field has a stable ID, and a saved value always wins over the theme's 
 Bolt Edit updates through GitHub releases and shows up in the normal WordPress plugin updates. Use **Bolt Edit → Features → Plugin updates → Check for updates** to check right away. Updates keep your content, comments and settings.
 
 == Changelog ==
+
+= 1.3.8 =
+* New: bulk actions for comments, administrators can delete resolved comments, counts on the Open and Resolved filters, and Undo after a bulk resolve or reopen.
+* New: drag the Edit and Dev bubble anywhere on the page. It remembers where you left it in that browser.
+* New: Rank Math, Yoast SEO and SEOPress get the text of the rendered page, so their content checks work on Bolt Edit pages.
+* New: when a theme has no editor styles, the block editor gets a clean system-font style. The filter bolt_edit_editor_fallback_styles turns it off.
+* New: AI instructions for flexible sections (ACF Pro or Secure Custom Fields), components, translation plugins, custom field edit screens, and a Migration tab for converting an existing website from a pagebuilder.
+* Changed: Bolt Edit no longer has its own SEO box. An SEO plugin does the SEO when you want one, such as Rank Math. Titles and descriptions saved earlier stay in the database but are no longer printed.
+* Changed: the AI instructions no longer ask which SEO plugin or navigation approach to use. Navigation is always built with WordPress menus.
+* Fixed: when an image a page still uses is deleted from the Media Library, editors see a clickable placeholder to choose a new one. Visitors still see nothing.
+* Fixed: the Media Library popup stays readable on themes with light text.
+* Improved: choosing an image with Use image saves it straight away.
+* Improved: the Templates tab reads at most 500 pages per template, so it stays fast on large websites.
+* Fixed: the Access tile in the Features overview opens Access, comment pins no longer cover the Dev mode panel, and Plugin Check notices.
 
 = 1.2.0 =
 * New: translation plugins that read wpml-config.xml (such as Polylang and WPML) list the Bolt Edit texts for translation.

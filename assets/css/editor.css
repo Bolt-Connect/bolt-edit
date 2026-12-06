@@ -54,6 +54,18 @@ html.bolt-edit-selection-active #wpadminbar {
 	background: rgba(253, 252, 254, 0.82);
 }
 
+/* The bubble can be dragged out of the way, on every screen size. */
+.bolt-edit-toolbar {
+	touch-action: none;
+	-webkit-user-select: none;
+	user-select: none;
+}
+
+.bolt-edit-toolbar.is-dragging,
+.bolt-edit-toolbar.is-dragging * {
+	cursor: grabbing;
+}
+
 .bolt-edit-toolbar:focus-within {
 	box-shadow: 0 16px 38px rgba(33, 26, 52, 0.18), 0 2px 8px rgba(33, 26, 52, 0.08), 0 0 0 3px var(--bolt-edit-focus);
 }
@@ -604,3 +616,8 @@ a.bolt-edit-popup__button{display:inline-flex;align-items:center;justify-content
 .bolt-edit-comment-marker--other{background:var(--bolt-edit-muted)}
 .bolt-edit-comment-marker--other:focus-visible{outline-color:var(--bolt-edit-muted)}
 .bolt-edit-modal__frame[hidden]{display:none}
+.bolt-edit-field--image-missing{display:block;width:100%;min-height:120px;height:auto;background:rgba(127,127,127,.12);outline:1px dashed rgba(127,127,127,.5);outline-offset:-1px}
+
+/* The frontend Media Library is white, so give it WordPress's own dark text instead of the theme's body colour. */
+.media-modal{color:#1d2327;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.media-modal h1,.media-modal h2,.media-modal h3{font-family:inherit;color:inherit}

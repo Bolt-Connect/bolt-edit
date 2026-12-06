@@ -19,7 +19,8 @@ Bolt Edit is made for custom WordPress themes built by an AI coding agent such a
 - AI instructions per topic, with your own additions. A connected agent reads them with the `bolt-edit/get-instructions` ability.
 - A clean-up prompt that checks the whole site against the instructions.
 - Dev mode: inspect classes, spot hard-coded values and adjust spacing.
-- Templates overview, change log, access per role and a simple SEO box.
+- Templates overview, change log and access per role.
+- Works with your SEO plugin: Rank Math, Yoast SEO and SEOPress get the text of your real pages for their content checks.
 
 Visitors never load Bolt Edit, so it does not make your website slower.
 
@@ -48,6 +49,10 @@ The full instructions for coding agents are in [`docs/agent-instructions.md`](do
 - `bolt_edit_image()`
 - `bolt_edit_managed_region_open()` and `bolt_edit_managed_region_close()`
 
+
+## Version 1.3.8
+
+Bulk actions, counts and undo for comments. The Edit bubble can be dragged out of the way. The SEO box is gone: use an SEO plugin if you want one (Rank Math, Yoast SEO and SEOPress get the real page text for their content checks). Deleted images leave a clickable placeholder for editors, and choosing an image saves it straight away. New AI instructions for flexible sections, components, translations, custom fields and site migrations.
 
 ## Version 1.2.0
 

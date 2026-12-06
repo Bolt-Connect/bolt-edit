@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Bolt Edit 1.2.0\n"
+"Project-Id-Version: Bolt Edit 1.3.8\n"
 "Report-Msgid-Bugs-To: https://github.com/Bolt-Connect/bolt-edit/issues\n"
-"POT-Creation-Date: 2026-11-17 09:07+0000\n"
+"POT-Creation-Date: 2026-12-06 14:06+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
@@ -77,7 +77,7 @@ msgstr ""
 msgid "Changes"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:23 includes/admin/class-bolt-edit-admin-changelog.php:78 includes/admin/class-bolt-edit-admin-get-started.php:174
+#: includes/admin/class-bolt-edit-admin-changelog.php:23 includes/admin/class-bolt-edit-admin-changelog.php:114 includes/admin/class-bolt-edit-admin-get-started.php:174
 msgid "Comments"
 msgstr ""
 
@@ -93,119 +93,223 @@ msgstr ""
 msgid "Every change saved through Bolt Edit appears here, with the value before and after."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:77
+#: includes/admin/class-bolt-edit-admin-changelog.php:74
+msgid "No comments were changed."
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:113
 msgid "Client feedback"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:81
+#: includes/admin/class-bolt-edit-admin-changelog.php:121 includes/admin/class-bolt-edit-admin-changelog.php:160
+msgid "Undo"
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:126
 msgid "Comment status"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:82 includes/class-bolt-edit-plugin.php:243
-msgid "Open"
+#. translators: %s: number of open comments.
+#: includes/admin/class-bolt-edit-admin-changelog.php:127
+#, php-format
+msgid "Open (%s)"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:83 includes/class-bolt-edit-plugin.php:244
-msgid "Resolved"
+#. translators: %s: number of resolved comments.
+#: includes/admin/class-bolt-edit-admin-changelog.php:128
+#, php-format
+msgid "Resolved (%s)"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:89
+#: includes/admin/class-bolt-edit-admin-changelog.php:132
+msgid "Resolved comments are kept until you delete them. Deleting here removes them for good."
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:138
 msgid "No resolved comments yet"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:89
+#: includes/admin/class-bolt-edit-admin-changelog.php:138
 msgid "No open comments"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:90
+#: includes/admin/class-bolt-edit-admin-changelog.php:139
 msgid "Comments you resolve move here."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:90
+#: includes/admin/class-bolt-edit-admin-changelog.php:139
 msgid "Private notes left on the website appear here."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:99 includes/admin/class-bolt-edit-admin-changelog.php:157
+#: includes/admin/class-bolt-edit-admin-changelog.php:150
+msgid "Delete 1 comment permanently? This cannot be undone."
+msgstr ""
+
+#. translators: %d: number of comments that will be deleted
+#: includes/admin/class-bolt-edit-admin-changelog.php:152
+#, php-format
+msgid "Delete %d comments permanently? This cannot be undone."
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:155
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:156
+msgid "Yes, delete"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: includes/admin/class-bolt-edit-admin-changelog.php:160 includes/admin/class-bolt-edit-admin-changelog.php:161
+#, php-format
+msgid "Select all %s"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: includes/admin/class-bolt-edit-admin-changelog.php:160
+#, php-format
+msgid "%d selected"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: includes/admin/class-bolt-edit-admin-changelog.php:160
+#, php-format
+msgid "All %s selected"
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:164
+msgid "Resolve selected"
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:166
+msgid "Reopen selected"
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:167
+msgid "Delete selected"
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:178 includes/admin/class-bolt-edit-admin-changelog.php:244
 msgid "Unknown user"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:105
+#: includes/admin/class-bolt-edit-admin-changelog.php:184
 msgid "the website"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:111
+#: includes/admin/class-bolt-edit-admin-changelog.php:192
+msgid "Select comment"
+msgstr ""
+
+#: includes/admin/class-bolt-edit-admin-changelog.php:194
 msgid "Page element"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:113 includes/admin/class-bolt-edit-admin-templates.php:228
+#: includes/admin/class-bolt-edit-admin-changelog.php:197 includes/admin/class-bolt-edit-admin-templates.php:228
 msgid "View"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:115
+#: includes/admin/class-bolt-edit-admin-changelog.php:199
 msgid "Reopen"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:115
+#: includes/admin/class-bolt-edit-admin-changelog.php:199
 msgid "Resolve"
 msgstr ""
 
+#: includes/admin/class-bolt-edit-admin-changelog.php:201 includes/class-bolt-edit-plugin.php:248 includes/class-bolt-edit-plugin.php:323
+msgid "Delete"
+msgstr ""
+
 #. translators: 1: user name with avatar, 2: page or location, 3: date and time.
-#: includes/admin/class-bolt-edit-admin-changelog.php:124
+#: includes/admin/class-bolt-edit-admin-changelog.php:211
 #, php-format
 msgid "%1$s commented on %2$s on %3$s"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:133
+#: includes/admin/class-bolt-edit-admin-changelog.php:220
 msgid "Edited"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:140
+#: includes/admin/class-bolt-edit-admin-changelog.php:227
 msgid "Comment pages"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:141
+#: includes/admin/class-bolt-edit-admin-changelog.php:228
 msgid "Previous"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:142
+#: includes/admin/class-bolt-edit-admin-changelog.php:229
 msgid "Next"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:178
+#: includes/admin/class-bolt-edit-admin-changelog.php:265
 msgid "a site-wide field"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:185 includes/admin/class-bolt-edit-admin-get-started.php:27 includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-plugin.php:234 includes/class-bolt-edit-plugin.php:235 includes/class-bolt-edit-plugin.php:283 includes/class-bolt-edit-plugin.php:303 includes/class-bolt-edit-plugin.php:323
+#: includes/admin/class-bolt-edit-admin-changelog.php:272 includes/admin/class-bolt-edit-admin-get-started.php:27 includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-plugin.php:236 includes/class-bolt-edit-plugin.php:237 includes/class-bolt-edit-plugin.php:285 includes/class-bolt-edit-plugin.php:305 includes/class-bolt-edit-plugin.php:325
 msgid "Edit"
 msgstr ""
 
 #. translators: 1: user name with avatar, 2: page or location, 3: date and time.
-#: includes/admin/class-bolt-edit-admin-changelog.php:192
+#: includes/admin/class-bolt-edit-admin-changelog.php:279
 #, php-format
 msgid "%1$s updated %2$s on %3$s"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:201
+#: includes/admin/class-bolt-edit-admin-changelog.php:288
 msgid "Before:"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:203
+#: includes/admin/class-bolt-edit-admin-changelog.php:290
 msgid "After:"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:246
+#: includes/admin/class-bolt-edit-admin-changelog.php:333
 msgid "No image"
 msgstr ""
 
 #. translators: %d: Media attachment ID.
-#: includes/admin/class-bolt-edit-admin-changelog.php:253
+#: includes/admin/class-bolt-edit-admin-changelog.php:340
 #, php-format
 msgid "Media #%d"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:265 includes/admin/class-bolt-edit-admin-changelog.php:271
+#: includes/admin/class-bolt-edit-admin-changelog.php:352 includes/admin/class-bolt-edit-admin-changelog.php:358
 msgid "Empty"
 msgstr ""
+
+#. translators: %s: number of comments.
+#: includes/admin/class-bolt-edit-admin-changelog.php:79
+#, php-format
+msgid "%s comment resolved."
+msgid_plural "%s comments resolved."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of comments.
+#: includes/admin/class-bolt-edit-admin-changelog.php:83
+#, php-format
+msgid "%s comment reopened."
+msgid_plural "%s comments reopened."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of comments.
+#: includes/admin/class-bolt-edit-admin-changelog.php:87
+#, php-format
+msgid "%s comment deleted."
+msgid_plural "%s comments deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of comments.
+#: includes/admin/class-bolt-edit-admin-changelog.php:90
+#, php-format
+msgid "Undone: %s comment moved back."
+msgid_plural "Undone: %s comments moved back."
+msgstr[0] ""
+msgstr[1] ""
 
 #: includes/admin/class-bolt-edit-admin-features.php:17 includes/admin/class-bolt-edit-admin-features.php:20
 msgid "Nobody yet"
@@ -227,7 +331,7 @@ msgstr ""
 msgid "Focus mode"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:27 includes/admin/class-bolt-edit-admin-features.php:82 includes/class-bolt-edit-dev.php:123
+#: includes/admin/class-bolt-edit-admin-features.php:27 includes/admin/class-bolt-edit-admin-features.php:82 includes/class-bolt-edit-dev.php:124
 msgid "Dev mode"
 msgstr ""
 
@@ -355,7 +459,7 @@ msgstr ""
 msgid "Your email"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:102 includes/admin/class-bolt-edit-admin-features.php:107 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/class-bolt-edit-plugin.php:240
+#: includes/admin/class-bolt-edit-admin-features.php:102 includes/admin/class-bolt-edit-admin-features.php:107 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/class-bolt-edit-plugin.php:242
 msgid "Send"
 msgstr ""
 
@@ -497,7 +601,7 @@ msgstr ""
 msgid "Describe the website and let your agent design and build the complete theme from scratch."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-get-started.php:95 includes/admin/class-bolt-edit-admin-get-started.php:106 includes/admin/class-bolt-edit-admin-get-started.php:118 includes/class-bolt-edit-ai-instructions.php:444
+#: includes/admin/class-bolt-edit-admin-get-started.php:95 includes/admin/class-bolt-edit-admin-get-started.php:106 includes/admin/class-bolt-edit-admin-get-started.php:118 includes/class-bolt-edit-ai-instructions.php:445
 msgid "Prompt copied"
 msgstr ""
 
@@ -537,7 +641,7 @@ msgstr ""
 msgid "AI makes mistakes. It skips a step, jumps ahead and forgets things along the way. The clean-up prompt makes your agent check the whole site against the Bolt Edit instructions, from the CSS to SEO, mobile and speed, and fix what slipped. It ends with a short summary in plain words. After that, check every page yourself and test your text, buttons and images in Bolt Edit."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-get-started.php:118 includes/class-bolt-edit-ai-instructions.php:444
+#: includes/admin/class-bolt-edit-admin-get-started.php:118 includes/class-bolt-edit-ai-instructions.php:445
 msgid "Copy clean-up prompt"
 msgstr ""
 
@@ -623,11 +727,11 @@ msgstr ""
 msgid "Edit saves the change. Comment sends you a private note about that exact spot."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-plugin.php:304 includes/class-bolt-edit-plugin.php:309
+#: includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-plugin.php:306 includes/class-bolt-edit-plugin.php:311
 msgid "Comment"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-ai-instructions.php:420 includes/class-bolt-edit-plugin.php:250 includes/class-bolt-edit-plugin.php:256 includes/class-bolt-edit-plugin.php:321 includes/class-bolt-edit-plugin.php:375
+#: includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-ai-instructions.php:421 includes/class-bolt-edit-plugin.php:252 includes/class-bolt-edit-plugin.php:258 includes/class-bolt-edit-plugin.php:323 includes/class-bolt-edit-plugin.php:377
 msgid "Save"
 msgstr ""
 
@@ -793,7 +897,7 @@ msgstr[1] ""
 msgid "Save settings"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-ui.php:71 includes/class-bolt-edit-plugin.php:236
+#: includes/admin/class-bolt-edit-admin-ui.php:71 includes/class-bolt-edit-plugin.php:238
 msgid "Saved"
 msgstr ""
 
@@ -889,7 +993,7 @@ msgstr ""
 msgid "Change log"
 msgstr ""
 
-#: includes/class-bolt-edit-admin.php:107 includes/class-bolt-edit-ai-instructions.php:377 includes/class-bolt-edit-ai-instructions.php:431
+#: includes/class-bolt-edit-admin.php:107 includes/class-bolt-edit-ai-instructions.php:375 includes/class-bolt-edit-ai-instructions.php:432
 msgid "AI instructions"
 msgstr ""
 
@@ -918,7 +1022,7 @@ msgid "Agents often paste the header and footer into every page, or forget the 4
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:39
-msgid "One shared header and footer for the whole site, repeated sections in one file, and a 404, search and blog template in your design."
+msgid "One shared header and footer for the whole site, repeated sections in one file, components for designs that repeat (like a team card), and a 404, search and blog template in your design."
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:40
@@ -950,7 +1054,7 @@ msgid "Hard-coded text and images can only be changed by a developer, and some c
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:53
-msgid "Every text and image on the page becomes editable on the front end. Images go into the Media Library in a fixed frame, so replacing a photo never breaks the layout. Content from plugins like ACF or WooCommerce stays where it is. Images come from your own files, free Pexels and Unsplash photos, or the image model of your AI."
+msgid "Every text and image on the page becomes editable on the front end. Images go into the Media Library in a fixed frame, so replacing a photo never breaks the layout. Content from plugins like ACF or WooCommerce stays where it is. Images come from your own files, free Pexels and Unsplash photos, or the image model of your AI. Only when you ask for it, the agent builds pages your client puts together from predefined sections, using ACF Pro or Secure Custom Fields. Custom fields built by hand get a clean edit screen: aligned fields, one input height and real repeaters."
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:54
@@ -1025,147 +1129,155 @@ msgstr ""
 msgid "Example: Never put passwords or API keys in theme files."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:87 includes/class-bolt-edit-seo.php:250
+#: includes/class-bolt-edit-ai-instructions.php:87
 msgid "SEO"
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:88
-msgid "Bolt Edit pages keep their content in the theme, so SEO plugins like Yoast and Rank Math see an empty page. Google does not mind, but those plugins do."
+msgid "Bolt Edit pages keep their content in the theme, so the content checks of SEO plugins like Yoast, Rank Math and SEOPress see an empty page. Google does not mind, but those plugins do."
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:89
-msgid "The agent first checks whether your site already has an SEO plugin, then follows one of two paths. Either way, every page gets one main heading and every image gets alt text."
+msgid "Your SEO plugin does the SEO. The agent does not choose or install one for you, so you can add the one you like whenever you want. It builds the theme so any SEO plugin can take over, also one you install later. Bolt Edit gives Yoast, Rank Math and SEOPress the text of your real pages, so their checks work. Every page gets one main heading and every image gets alt text."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:92
-msgid "You have an SEO plugin"
-msgstr ""
-
-#: includes/class-bolt-edit-ai-instructions.php:93
-msgid "The plugin owns your titles, descriptions and sitemap. The agent only gives it the text of your pages, so its content checks work, and it prints no SEO tags itself."
-msgstr ""
-
-#: includes/class-bolt-edit-ai-instructions.php:96
-msgid "You have no SEO plugin"
-msgstr ""
-
-#: includes/class-bolt-edit-ai-instructions.php:97
-msgid "Bolt Edit adds an SEO box to every page and post with a title and a meta description. The agent fills it in from the real page content."
-msgstr ""
-
-#: includes/class-bolt-edit-ai-instructions.php:100
+#: includes/class-bolt-edit-ai-instructions.php:90
 msgid "Example: Write SEO titles in Dutch and keep them under 55 characters."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:104
+#: includes/class-bolt-edit-ai-instructions.php:94
 msgid "Final checks"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:105
+#: includes/class-bolt-edit-ai-instructions.php:95
 msgid "Without a check, a theme can look finished and still miss pages, have the wrong images or broken edit buttons."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:106
+#: includes/class-bolt-edit-ai-instructions.php:96
 msgid "The agent runs a checklist before it calls a theme done, and follows a list of things it must never do."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:107
+#: includes/class-bolt-edit-ai-instructions.php:97
 msgid "Example: Also check the site at 320 px wide."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:274 includes/class-bolt-edit-client.php:278 includes/class-bolt-edit-client.php:337 includes/class-bolt-edit-dev.php:157
+#: includes/class-bolt-edit-ai-instructions.php:101
+msgid "Migration"
+msgstr ""
+
+#: includes/class-bolt-edit-ai-instructions.php:102
+msgid "Only when you ask your agent to convert an existing website to Bolt Edit. For a new website this tab is not used, so most people never need it."
+msgstr ""
+
+#: includes/class-bolt-edit-ai-instructions.php:103
+msgid "A pagebuilder site has years of pages, plugins, forms and URLs. An agent that just starts rebuilding can break your SEO, lose a form or leave the site half switched."
+msgstr ""
+
+#: includes/class-bolt-edit-ai-instructions.php:104
+msgid "The agent always builds a new theme next to the old one and starts with a plan you approve. It lists everything the site uses, keeps your old URLs working with redirects and runs a final check. Only then does it switch to the new theme and turn off the pagebuilder. Nothing is deleted, so you can always go back. It covers Elementor, Divi, Bricks and Gutenberg, and works for other pagebuilders too."
+msgstr ""
+
+#: includes/class-bolt-edit-ai-instructions.php:105
+msgid "Example: Keep the contact form plugin we use now."
+msgstr ""
+
+#: includes/class-bolt-edit-ai-instructions.php:272 includes/class-bolt-edit-client.php:278 includes/class-bolt-edit-client.php:337 includes/class-bolt-edit-dev.php:158
 msgid "You cannot change these settings."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:345
+#: includes/class-bolt-edit-ai-instructions.php:343
 msgid "The instructions file could not be found. Reinstall Bolt Edit to restore it."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:356
+#: includes/class-bolt-edit-ai-instructions.php:354
 msgid "AI instruction sections"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:364 includes/class-bolt-edit-ai-instructions.php:431
+#: includes/class-bolt-edit-ai-instructions.php:362 includes/class-bolt-edit-ai-instructions.php:432
 msgid "Clean-up"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:381 includes/class-bolt-edit-ai-instructions.php:434
-msgid "The problem:"
+#: includes/class-bolt-edit-ai-instructions.php:380
+msgid "Only used for conversions:"
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:382 includes/class-bolt-edit-ai-instructions.php:435
+msgid "The problem:"
+msgstr ""
+
+#: includes/class-bolt-edit-ai-instructions.php:383 includes/class-bolt-edit-ai-instructions.php:436
 msgid "The solution:"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:384 includes/class-bolt-edit-ai-instructions.php:436
+#: includes/class-bolt-edit-ai-instructions.php:385 includes/class-bolt-edit-ai-instructions.php:437
 msgid "Good to know:"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:398
+#: includes/class-bolt-edit-ai-instructions.php:399
 msgid "The default for this section changed."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:398
+#: includes/class-bolt-edit-ai-instructions.php:399
 msgid "Your additions are untouched. Open the default below to see what is new."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:399
+#: includes/class-bolt-edit-ai-instructions.php:400
 msgid "Got it"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:404
+#: includes/class-bolt-edit-ai-instructions.php:405
 msgid "Default instructions"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:404
+#: includes/class-bolt-edit-ai-instructions.php:405
 msgid "Read only. Updated with the plugin."
 msgstr ""
 
 #. translators: %s: section name
-#: includes/class-bolt-edit-ai-instructions.php:405
+#: includes/class-bolt-edit-ai-instructions.php:406
 #, php-format
 msgid "Default instructions: %s"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:411
+#: includes/class-bolt-edit-ai-instructions.php:412
 msgid "Your additions"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:412
+#: includes/class-bolt-edit-ai-instructions.php:413
 msgid "Added after the default. If your text conflicts with the default, yours wins."
 msgstr ""
 
 #. translators: %s: time since the last save, such as 2 days
-#: includes/class-bolt-edit-ai-instructions.php:415
+#: includes/class-bolt-edit-ai-instructions.php:416
 #, php-format
 msgid "Last saved %s ago"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:415
+#: includes/class-bolt-edit-ai-instructions.php:416
 msgid "Nothing added yet"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:418
+#: includes/class-bolt-edit-ai-instructions.php:419
 msgid "Clear additions"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:434
+#: includes/class-bolt-edit-ai-instructions.php:435
 msgid "AI makes mistakes. While it builds, it skips steps, jumps ahead and forgets parts of these instructions."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:435
+#: includes/class-bolt-edit-ai-instructions.php:436
 msgid "One prompt that makes your agent read all the instructions again, check the whole site against them and fix what slipped. The site keeps looking the same, and the agent ends with a short summary in non-technical words."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:436
+#: includes/class-bolt-edit-ai-instructions.php:437
 msgid "Use it before you launch and after bigger changes. Your own additions in the other tabs are part of the check."
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:439
+#: includes/class-bolt-edit-ai-instructions.php:440
 msgid "Clean-up prompt"
 msgstr ""
 
-#: includes/class-bolt-edit-ai-instructions.php:440
+#: includes/class-bolt-edit-ai-instructions.php:441
 msgid "Adjust it here before you copy it. Your changes are only for this copy and are not saved."
 msgstr ""
 
@@ -1237,179 +1349,187 @@ msgstr ""
 msgid "This role has no access to Bolt Edit. Change it under Features, Access."
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:315 includes/class-bolt-edit-dev.php:203
+#: includes/class-bolt-edit-client.php:315 includes/class-bolt-edit-dev.php:204
 msgid "This user cannot be added."
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:321 includes/class-bolt-edit-dev.php:209
+#: includes/class-bolt-edit-client.php:321 includes/class-bolt-edit-dev.php:210
 msgid "Nothing to do."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:106 includes/class-bolt-edit-comments.php:126 includes/class-bolt-edit-comments.php:153 includes/class-bolt-edit-comments.php:235
+#: includes/class-bolt-edit-comments.php:109 includes/class-bolt-edit-comments.php:129 includes/class-bolt-edit-comments.php:156 includes/class-bolt-edit-comments.php:238
 msgid "This comment could not be found."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:109
+#: includes/class-bolt-edit-comments.php:112
 msgid "You can only delete your own comments."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:114
+#: includes/class-bolt-edit-comments.php:117
 msgid "The comment could not be deleted. Please try again."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:129
+#: includes/class-bolt-edit-comments.php:132
 msgid "You can only edit your own comments."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:133 includes/class-bolt-edit-comments.php:200
+#: includes/class-bolt-edit-comments.php:136 includes/class-bolt-edit-comments.php:203
 msgid "Write a comment of up to 5,000 characters."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:142 includes/class-bolt-edit-comments.php:219
+#: includes/class-bolt-edit-comments.php:145 includes/class-bolt-edit-comments.php:222
 msgid "The comment could not be saved. Please try again."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:162
+#: includes/class-bolt-edit-comments.php:165
 msgid "Choose a page on this website."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:167
+#: includes/class-bolt-edit-comments.php:170
 msgid "Comments belong on the frontend website."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:209
+#: includes/class-bolt-edit-comments.php:212
 msgid "Select an element to attach your comment."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:239
+#: includes/class-bolt-edit-comments.php:242
 msgid "The comment status could not be saved."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:249
+#: includes/class-bolt-edit-comments.php:252
 msgid "You cannot resolve comments."
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:118
-msgid "Dev"
+#: includes/class-bolt-edit-comments.php:367 includes/class-bolt-edit-comments.php:406
+msgid "You cannot change comments."
+msgstr ""
+
+#: includes/class-bolt-edit-comments.php:391
+msgid "You cannot delete comments."
 msgstr ""
 
 #: includes/class-bolt-edit-dev.php:119
-msgid "Copied"
+msgid "Dev"
 msgstr ""
 
 #: includes/class-bolt-edit-dev.php:120
+msgid "Copied"
+msgstr ""
+
+#: includes/class-bolt-edit-dev.php:121
 msgid "Copy selector"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:121 includes/class-bolt-edit-plugin.php:255 includes/class-bolt-edit-plugin.php:306
+#: includes/class-bolt-edit-dev.php:122 includes/class-bolt-edit-plugin.php:257 includes/class-bolt-edit-plugin.php:308
 msgid "Close"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:122
+#: includes/class-bolt-edit-dev.php:123
 msgid "Classes"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:124
+#: includes/class-bolt-edit-dev.php:125
 msgid "Copy"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:125
+#: includes/class-bolt-edit-dev.php:126
 msgid "No classes on this element."
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:126
+#: includes/class-bolt-edit-dev.php:127
 msgid "Bolt Edit field"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:127
+#: includes/class-bolt-edit-dev.php:128
 msgid "Styling"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:128
+#: includes/class-bolt-edit-dev.php:129
 msgid "Font"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:129
+#: includes/class-bolt-edit-dev.php:130
 msgid "Size"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:130
+#: includes/class-bolt-edit-dev.php:131
 msgid "Colour"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:131
+#: includes/class-bolt-edit-dev.php:132
 msgid "Hard-coded in the CSS"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:132
+#: includes/class-bolt-edit-dev.php:133
 msgid "Browser default"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:133
+#: includes/class-bolt-edit-dev.php:134
 msgid "from"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:134
+#: includes/class-bolt-edit-dev.php:135
 msgid "Consistency check"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:135 includes/class-bolt-edit-plugin.php:235
+#: includes/class-bolt-edit-dev.php:136 includes/class-bolt-edit-plugin.php:237
 msgid "Done"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:136
+#: includes/class-bolt-edit-dev.php:137
 msgid "Hide results"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:137
+#: includes/class-bolt-edit-dev.php:138
 msgid "Framework class"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:138
+#: includes/class-bolt-edit-dev.php:139
 msgid "Uses variables"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:139
+#: includes/class-bolt-edit-dev.php:140
 msgid "None"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:140
+#: includes/class-bolt-edit-dev.php:141
 msgid "Check the whole page"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:141
+#: includes/class-bolt-edit-dev.php:142
 msgid "Checking..."
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:142
+#: includes/class-bolt-edit-dev.php:143
 msgid "Fonts"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:143
+#: includes/class-bolt-edit-dev.php:144
 msgid "Sizes"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:144
+#: includes/class-bolt-edit-dev.php:145
 msgid "Colours"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:145
+#: includes/class-bolt-edit-dev.php:146
 msgid "Elements to look at"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:146
+#: includes/class-bolt-edit-dev.php:147
 msgid "Some stylesheets come from another domain and cannot be read."
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:147
+#: includes/class-bolt-edit-dev.php:148
 msgid "text elements use only variables (or the browser default)."
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:148
+#: includes/class-bolt-edit-dev.php:149
 msgid "Only the first 1500 text elements were checked."
 msgstr ""
 
-#: includes/class-bolt-edit-fields.php:123 includes/class-bolt-edit-plugin.php:143
+#: includes/class-bolt-edit-fields.php:123 includes/class-bolt-edit-plugin.php:145
 msgid "This content field is no longer available."
 msgstr ""
 
@@ -1439,168 +1559,156 @@ msgstr ""
 msgid "Keep this text to %d characters or fewer."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:237
+#: includes/class-bolt-edit-plugin.php:239
 msgid "Something went wrong. Please try again."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:238 includes/template-functions.php:127
+#: includes/class-bolt-edit-plugin.php:240 includes/template-functions.php:127
 msgid "Choose image"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:239
+#: includes/class-bolt-edit-plugin.php:241
 msgid "Use image"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:241
+#: includes/class-bolt-edit-plugin.php:243
 msgid "Comment posted"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:242
+#: includes/class-bolt-edit-plugin.php:244
 msgid "Comment updated"
 msgstr ""
 
 #: includes/class-bolt-edit-plugin.php:245
-msgid "edited"
+msgid "Open"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:246 includes/class-bolt-edit-plugin.php:321
-msgid "Delete"
+#: includes/class-bolt-edit-plugin.php:246
+msgid "Resolved"
 msgstr ""
 
 #: includes/class-bolt-edit-plugin.php:247
-msgid "Click again to delete"
-msgstr ""
-
-#: includes/class-bolt-edit-plugin.php:248
-msgid "Comment deleted"
+msgid "edited"
 msgstr ""
 
 #: includes/class-bolt-edit-plugin.php:249
-msgid "Write a comment first."
+msgid "Click again to delete"
+msgstr ""
+
+#: includes/class-bolt-edit-plugin.php:250
+msgid "Comment deleted"
 msgstr ""
 
 #: includes/class-bolt-edit-plugin.php:251
-msgid "Page section"
-msgstr ""
-
-#: includes/class-bolt-edit-plugin.php:252
-msgid "The original element has changed. This comment is still saved with its page context."
+msgid "Write a comment first."
 msgstr ""
 
 #: includes/class-bolt-edit-plugin.php:253
-msgid "Select the text you want to turn into a link first."
+msgid "Page section"
 msgstr ""
 
 #: includes/class-bolt-edit-plugin.php:254
+msgid "The original element has changed. This comment is still saved with its page context."
+msgstr ""
+
+#: includes/class-bolt-edit-plugin.php:255
+msgid "Select the text you want to turn into a link first."
+msgstr ""
+
+#: includes/class-bolt-edit-plugin.php:256
 msgid "Edit content"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:257
+#: includes/class-bolt-edit-plugin.php:259
 msgid "Edit in the editor"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:258 includes/class-bolt-edit-plugin.php:314
+#: includes/class-bolt-edit-plugin.php:260 includes/class-bolt-edit-plugin.php:316
 msgid "Edit this content"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:258
+#: includes/class-bolt-edit-plugin.php:260
 msgid "Editable in the editor"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:259
+#: includes/class-bolt-edit-plugin.php:261
 msgid "Loading editor..."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:260
+#: includes/class-bolt-edit-plugin.php:262
 msgid "Updating..."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:261
+#: includes/class-bolt-edit-plugin.php:263
 msgid "You have unsaved changes. Close without saving?"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:262
+#: includes/class-bolt-edit-plugin.php:264
 msgid "Open in dashboard"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:302
+#: includes/class-bolt-edit-plugin.php:304
 msgid "Selected element action"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:309
+#: includes/class-bolt-edit-plugin.php:311
 msgid "Write a comment"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:310
+#: includes/class-bolt-edit-plugin.php:312
 msgid "Private feedback for your site team. This does not change the page."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:313
+#: includes/class-bolt-edit-plugin.php:315
 msgid "You do not have access to edit this. It is managed by another plugin. Ask an administrator if you need to change it."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:320
+#: includes/class-bolt-edit-plugin.php:322
 msgid "Edit your comment"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:329
+#: includes/class-bolt-edit-plugin.php:331
 msgid "Formatting"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:332
+#: includes/class-bolt-edit-plugin.php:334
 msgid "Bold"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:333
+#: includes/class-bolt-edit-plugin.php:335
 msgid "Italic"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:334 includes/class-bolt-edit-plugin.php:360
+#: includes/class-bolt-edit-plugin.php:336 includes/class-bolt-edit-plugin.php:362
 msgid "Link"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:335
+#: includes/class-bolt-edit-plugin.php:337
 msgid "Bulleted list"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:336
+#: includes/class-bolt-edit-plugin.php:338
 msgid "Numbered list"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:348 includes/class-bolt-edit-plugin.php:361
+#: includes/class-bolt-edit-plugin.php:350 includes/class-bolt-edit-plugin.php:363
 msgid "https://example.com or /contact"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:348
+#: includes/class-bolt-edit-plugin.php:350
 msgid "Link address"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:350
+#: includes/class-bolt-edit-plugin.php:352
 msgid "Apply"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:356
+#: includes/class-bolt-edit-plugin.php:358
 msgid "Text"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:369
+#: includes/class-bolt-edit-plugin.php:371
 msgid "Replace image"
-msgstr ""
-
-#: includes/class-bolt-edit-seo.php:267
-msgid "SEO title"
-msgstr ""
-
-#: includes/class-bolt-edit-seo.php:269
-msgid "Leave empty to use the page title. The site name is added after it."
-msgstr ""
-
-#: includes/class-bolt-edit-seo.php:272
-msgid "Meta description"
-msgstr ""
-
-#: includes/class-bolt-edit-seo.php:274
-msgid "Leave empty to print no description. Search engines may show their own text."
 msgstr ""
 
 #: includes/class-bolt-edit-spacing.php:167

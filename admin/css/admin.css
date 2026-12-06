@@ -1270,3 +1270,27 @@ html {
 		grid-template-columns: 1fr;
 	}
 }
+
+/* Comments: bulk actions. */
+.bolt-edit-admin__bulk[hidden],
+.bolt-edit-admin__confirm[hidden],
+.bolt-edit-admin__bulk [hidden]{display:none}
+.bolt-edit-admin__bulk{display:flex;align-items:center;gap:10px;min-height:48px;margin:0 0 12px;padding:8px 16px;background:#fff;border:1px solid var(--bolt-edit-border);border-radius:8px}
+.bolt-edit-admin__bulk--active{background:var(--bolt-edit-subtle)}
+.bolt-edit-admin__bulk-spacer{flex:1}
+.bolt-edit-admin__check{display:inline-flex;align-items:center;gap:8px;margin:0;color:var(--bolt-edit-muted);cursor:pointer}
+.bolt-edit-admin__check input{margin:0;accent-color:var(--bolt-edit-accent)}
+.bolt-edit-admin__bulk--active [data-bulk-label]{color:var(--bolt-edit-ink);font-weight:600}
+.bolt-edit-admin__record-title{display:flex;align-items:center;gap:12px;min-width:0}
+.bolt-edit-admin__edit--danger{border-color:#b42318;color:#b42318}
+.bolt-edit-admin__edit--danger:hover,.bolt-edit-admin__edit--danger:focus{background:#b42318;color:#fff}
+.bolt-edit-admin__confirm{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:12px 16px;background:#fff;border:1px solid #b42318;border-radius:8px;color:var(--bolt-edit-ink)}
+.bolt-edit-admin__confirm p{flex:1;margin:0}
+.bolt-edit-admin__notice{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px;padding:10px 16px;background:var(--bolt-edit-subtle);border:1px solid var(--bolt-edit-border);border-radius:8px;color:var(--bolt-edit-ink)}
+.bolt-edit-admin__notice form{margin:0}
+.bolt-edit-admin__linkbutton{appearance:none;padding:0;border:0;background:none;color:var(--bolt-edit-accent);font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
+.bolt-edit-admin__hint{margin:0 0 16px;color:var(--bolt-edit-muted)}
+
+.bolt-edit-admin__record--leaving{opacity:0;transition:opacity .2s}
+.bolt-edit-admin__edit[disabled]{opacity:.5;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.bolt-edit-admin__record--leaving{transition:none}}
