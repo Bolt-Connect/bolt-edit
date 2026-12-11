@@ -22,6 +22,7 @@
 		comments: { tab: 'activity', sub: 'comments' },
 		'settings-overview': { tab: 'settings', sub: 'overview' },
 		'settings-access': { tab: 'settings', sub: 'access' },
+		'settings-pages': { tab: 'settings', sub: 'pages' },
 		'settings-focus': { tab: 'settings', sub: 'focus' },
 		'settings-dev': { tab: 'settings', sub: 'dev' },
 		'settings-framework': { tab: 'ai-instructions', sub: 'cleanup' },

@@ -28,9 +28,9 @@ Visitors never load Bolt Edit, so it does not make your website slower.
 
 - WordPress 6.4 or newer
 - PHP 7.4 or newer
-- A custom theme built to use Bolt Edit's helpers
+- A custom theme built to use Bolt Edit's helpers, or a website built with the WordPress block editor (turn on Regular pages)
 
-Bolt Edit does not make an existing pagebuilder site or block theme editable.
+Bolt Edit does not make pages of a pagebuilder such as Elementor editable.
 
 ## Installation
 
@@ -49,6 +49,10 @@ The full instructions for coding agents are in [`docs/agent-instructions.md`](do
 - `bolt_edit_image()`
 - `bolt_edit_managed_region_open()` and `bolt_edit_managed_region_close()`
 
+
+## Version 1.3.9
+
+Regular pages: use Bolt Edit on an existing website with a normal theme, such as Astra with Spectra. Texts, buttons and images in the content of pages and posts become editable on the website and are saved in the WordPress page itself, with a revision. Off by default, under **Bolt Edit → Features → Regular pages**.
 
 ## Version 1.3.8
 

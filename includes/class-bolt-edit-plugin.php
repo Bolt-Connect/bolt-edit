@@ -136,7 +136,12 @@ final class Bolt_Edit_Plugin {
 	 * @return WP_REST_Response|WP_Error
 	 */
 	public static function save_field( WP_REST_Request $request ) {
-		$id     = (string) $request->get_param( 'id' );
+		$id = (string) $request->get_param( 'id' );
+
+		if ( Bolt_Edit_Pages::owns( $id ) ) {
+			return Bolt_Edit_Pages::save( $request );
+		}
+
 		$schema = Bolt_Edit_Fields::get_schema( $id );
 
 		if ( ! $schema ) {

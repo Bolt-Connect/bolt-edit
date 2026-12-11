@@ -4,7 +4,7 @@ Tags: frontend editing, ai, custom theme, content editing, client editing
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.8
+Stable tag: 1.3.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -40,7 +40,7 @@ It is made for custom WordPress themes built by an AI coding agent such as Codex
 * **Turning Bolt Edit off is safe.** Your agent builds a normal WordPress theme, so every page keeps showing its content without Bolt Edit.
 * **A theme you can hand over.** One design system, real WordPress pages and images in the Media Library, so another developer can keep building.
 
-Bolt Edit does not make an existing pagebuilder site or block theme editable. It works with themes built to use its helpers.
+Bolt Edit works with themes built to use its helpers, and with pages made in the WordPress block editor when Regular pages is on. Pages of a pagebuilder such as Elementor are not editable.
 
 == Installation ==
 
@@ -55,7 +55,7 @@ Bolt Edit does not make an existing pagebuilder site or block theme editable. It
 
 = Does Bolt Edit work with my existing theme or pagebuilder? =
 
-No. Bolt Edit works with a theme that was built to use its helpers. Sites built with a pagebuilder or with block templates are not supported.
+With an existing theme, yes: turn on Regular pages to edit the texts and images of pages made in the WordPress block editor. Pages of a pagebuilder such as Elementor are not supported.
 
 = Who can edit content? =
 
@@ -82,6 +82,9 @@ Yes. Each field has a stable ID, and a saved value always wins over the theme's 
 Bolt Edit updates through GitHub releases and shows up in the normal WordPress plugin updates. Use **Bolt Edit → Features → Plugin updates → Check for updates** to check right away. Updates keep your content, comments and settings.
 
 == Changelog ==
+
+= 1.3.9 =
+* New: Regular pages. Edit the texts, buttons and images of normal pages and posts on an existing website, such as Astra with Spectra. Turn it on in Bolt Edit, Features, Regular pages. It is off by default. Headers, footers, menus, widgets, forms and pagebuilder pages are left alone.
 
 = 1.3.8 =
 * New: bulk actions for comments, administrators can delete resolved comments, counts on the Open and Resolved filters, and Undo after a bulk resolve or reopen.

@@ -275,6 +275,10 @@ html.bolt-edit-selection-active:not(.bolt-edit-media-open) body > :not(:where(.b
 	place-items: center;
 }
 
+.bolt-edit-popup__tool[hidden] {
+	display: none;
+}
+
 .bolt-edit-popup__tool:hover {
 	background: var(--bolt-edit-subtle);
 	color: var(--bolt-edit-ink);

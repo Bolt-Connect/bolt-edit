@@ -1,6 +1,6 @@
 <?php
 /**
- * Bolt Edit admin: Features tab: Access, Focus mode, Dev mode, Clean-up, Hidden status and Plugin updates.
+ * Bolt Edit admin: Features tab: Access, Regular pages, Focus mode, Dev mode, Clean-up, Hidden status and Plugin updates.
  *
  * @package Bolt_Edit
  */
@@ -23,6 +23,7 @@ final class Bolt_Edit_Admin_Features {
 		// The parts of this tab, in menu order: label, icon, whether it is set up, and its status line.
 		$sections = array(
 			'access'    => array( __( 'Access', 'bolt-edit' ), 'dashicons-lock', null !== Bolt_Edit_Access::saved_roles(), Bolt_Edit_Access::status() ),
+			'pages'     => array( __( 'Regular pages', 'bolt-edit' ), 'dashicons-admin-page', Bolt_Edit_Pages::is_on(), Bolt_Edit_Pages::is_on() ? __( 'On', 'bolt-edit' ) : __( 'Off', 'bolt-edit' ) ),
 			'focus'     => array( __( 'Focus mode', 'bolt-edit' ), 'dashicons-admin-users', $role_ready, $focus_status ),
 			'dev'       => array( __( 'Dev mode', 'bolt-edit' ), 'dashicons-editor-code', $dev_count > 0, $dev_status ),
 			'hidden'    => array( __( 'Hidden status', 'bolt-edit' ), 'dashicons-visibility', $hidden_on, $hidden_status ),
@@ -54,6 +55,10 @@ final class Bolt_Edit_Admin_Features {
 
 				<div data-subtab-panel="access" hidden>
 					<?php Bolt_Edit_Access::render_panel(); ?>
+				</div>
+
+				<div data-subtab-panel="pages" hidden>
+					<?php Bolt_Edit_Pages::render_panel(); ?>
 				</div>
 
 				<div data-subtab-panel="focus" hidden>

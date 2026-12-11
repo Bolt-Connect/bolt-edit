@@ -471,6 +471,8 @@
 		Object.keys( editors ).forEach( ( key ) => {
 			editors[ key ].hidden = key !== type;
 		} );
+		// A text inside a regular page is one block, so it cannot hold a list.
+		tools.forEach( ( tool ) => { tool.hidden = Boolean( field.dataset.boltEditHash ) && /List$/.test( tool.dataset.boltEditCommand ); } );
 		popup.classList.toggle( 'bolt-edit-popup--wide', 'richtext' === type );
 		hideLinkRow();
 		error.hidden = true;
@@ -494,7 +496,7 @@
 
 		if ( 'richtext' === type ) {
 			lastRange = null;
-			richtextInput.innerHTML = field.innerHTML;
+			richtextInput.innerHTML = field.dataset.boltEditValue ?? field.innerHTML;
 			positionPopup( field );
 			window.requestAnimationFrame( () => {
 				richtextInput.focus();
@@ -518,7 +520,7 @@
 			return;
 		}
 
-		input.value = field.textContent.trim();
+		input.value = ( field.dataset.boltEditValue ?? field.textContent ).trim();
 		input.maxLength = Number.parseInt( field.dataset.boltEditMaxLength, 10 ) || 160;
 		resizeInput();
 		window.requestAnimationFrame( () => {
@@ -565,6 +567,12 @@
 	};
 
 	const updateField = ( field, data ) => {
+		// Regular pages: remember what is stored now, for the next edit of the same text.
+		if ( data.hash ) {
+			field.dataset.boltEditHash = data.hash;
+			if ( typeof data.value === 'string' ) { field.dataset.boltEditValue = data.value; }
+		}
+
 		switch ( data.type ) {
 			case 'image':
 				if ( ! data.image ) {
@@ -575,8 +583,11 @@
 				field.classList.remove( 'bolt-edit-image-placeholder' );
 				field.src = data.image.url;
 				field.alt = data.image.alt;
-				field.width = data.image.width;
-				field.height = data.image.height;
+				// A regular page decides the size of its own images.
+				if ( ! data.hash ) {
+					field.width = data.image.width;
+					field.height = data.image.height;
+				}
 
 				if ( data.image.srcset ) {
 					field.srcset = data.image.srcset;
@@ -635,6 +646,7 @@
 					body: JSON.stringify( {
 						value: getSubmittedValue( fieldType( selectedField ) ),
 						page_id: Number.parseInt( window.boltEditEditor.pageId, 10 ) || 0,
+						hash: selectedField.dataset.boltEditHash,
 					} ),
 				}
 			);

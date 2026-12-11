@@ -345,6 +345,9 @@ final class Bolt_Edit_Client {
 		if ( 'access' === $group ) {
 			Bolt_Edit_Access::save_from_post();
 		}
+		if ( 'pages' === $group ) {
+			Bolt_Edit_Pages::save_from_post();
+		}
 		if ( 'view' === $group ) {
 			if ( ! empty( $_POST['show_hidden'] ) ) {
 				update_user_meta( get_current_user_id(), Bolt_Edit_Plugin::SHOW_HIDDEN_META, '1' );
@@ -352,7 +355,7 @@ final class Bolt_Edit_Client {
 				delete_user_meta( get_current_user_id(), Bolt_Edit_Plugin::SHOW_HIDDEN_META );
 			}
 		}
-		wp_safe_redirect( add_query_arg( array( 'page' => Bolt_Edit_Admin::MENU_SLUG, 'bolt-edit-settings-saved' => '1' ), admin_url( 'admin.php' ) ) . ( 'view' === $group ? '#settings-hidden' : ( 'dev' === $group ? '#settings-dev' : ( 'access' === $group ? '#settings-access' : '#settings-focus' ) ) ) );
+		wp_safe_redirect( add_query_arg( array( 'page' => Bolt_Edit_Admin::MENU_SLUG, 'bolt-edit-settings-saved' => '1' ), admin_url( 'admin.php' ) ) . ( 'view' === $group ? '#settings-hidden' : ( 'dev' === $group ? '#settings-dev' : ( 'access' === $group ? '#settings-access' : ( 'pages' === $group ? '#settings-pages' : '#settings-focus' ) ) ) ) );
 		exit;
 	}
 }
