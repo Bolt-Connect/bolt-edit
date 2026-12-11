@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Bolt Edit 1.3.9\n"
+"Project-Id-Version: Bolt Edit 1.4.0\n"
 "Report-Msgid-Bugs-To: https://github.com/Bolt-Connect/bolt-edit/issues\n"
-"POT-Creation-Date: 2026-12-11 13:44+0000\n"
+"POT-Creation-Date: 2026-12-11 14:41+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 "X-Domain: bolt-edit\n"
 
-#: includes/admin/class-bolt-edit-admin-about.php:21 includes/class-bolt-edit-admin.php:99
+#: includes/admin/class-bolt-edit-admin-about.php:21 includes/class-bolt-edit-admin.php:118
 msgid "About"
 msgstr ""
 
@@ -49,7 +49,7 @@ msgstr ""
 msgid "Contact Bolt Connect"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-about.php:64 includes/class-bolt-edit-admin.php:101
+#: includes/admin/class-bolt-edit-admin-about.php:64 includes/class-bolt-edit-admin.php:120
 msgid "License"
 msgstr ""
 
@@ -217,7 +217,7 @@ msgstr ""
 msgid "Resolve"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:201 includes/class-bolt-edit-plugin.php:253 includes/class-bolt-edit-plugin.php:328
+#: includes/admin/class-bolt-edit-admin-changelog.php:201 includes/class-bolt-edit-plugin.php:267 includes/class-bolt-edit-plugin.php:343
 msgid "Delete"
 msgstr ""
 
@@ -247,7 +247,7 @@ msgstr ""
 msgid "a site-wide field"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-changelog.php:272 includes/admin/class-bolt-edit-admin-get-started.php:27 includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-plugin.php:241 includes/class-bolt-edit-plugin.php:242 includes/class-bolt-edit-plugin.php:290 includes/class-bolt-edit-plugin.php:310 includes/class-bolt-edit-plugin.php:330
+#: includes/admin/class-bolt-edit-admin-changelog.php:272 includes/admin/class-bolt-edit-admin-get-started.php:27 includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-plugin.php:255 includes/class-bolt-edit-plugin.php:256 includes/class-bolt-edit-plugin.php:305 includes/class-bolt-edit-plugin.php:325 includes/class-bolt-edit-plugin.php:345
 msgid "Edit"
 msgstr ""
 
@@ -311,173 +311,85 @@ msgid_plural "Undone: %s comments moved back."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:17 includes/admin/class-bolt-edit-admin-features.php:20
-msgid "Nobody yet"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:21 includes/admin/class-bolt-edit-admin-features.php:26 includes/admin/class-bolt-edit-admin-features.php:111
+#: includes/admin/class-bolt-edit-admin-features.php:13 includes/admin/class-bolt-edit-admin-features.php:18 includes/admin/class-bolt-edit-admin-features.php:71
 msgid "On"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:21 includes/admin/class-bolt-edit-admin-features.php:26 includes/admin/class-bolt-edit-admin-features.php:106
+#: includes/admin/class-bolt-edit-admin-features.php:13 includes/admin/class-bolt-edit-admin-features.php:18 includes/admin/class-bolt-edit-admin-features.php:66
 msgid "Off"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:25 includes/class-bolt-edit-access.php:78
+#: includes/admin/class-bolt-edit-admin-features.php:17 includes/class-bolt-edit-access.php:301
 msgid "Access"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:26 includes/class-bolt-edit-pages.php:1074
+#: includes/admin/class-bolt-edit-admin-features.php:18 includes/class-bolt-edit-pages.php:1083
 msgid "Regular pages"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:27 includes/admin/class-bolt-edit-admin-features.php:66 includes/admin/class-bolt-edit-admin-get-started.php:141
-msgid "Focus mode"
+#: includes/admin/class-bolt-edit-admin-features.php:19 includes/class-bolt-edit-notify.php:331
+msgid "Notifications"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:28 includes/admin/class-bolt-edit-admin-features.php:87 includes/class-bolt-edit-dev.php:124
-msgid "Dev mode"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:29
+#: includes/admin/class-bolt-edit-admin-features.php:20
 msgid "Hidden status"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:30 includes/class-bolt-edit-updates.php:193
+#: includes/admin/class-bolt-edit-admin-features.php:21 includes/class-bolt-edit-updates.php:193
 msgid "Plugin updates"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:34
+#: includes/admin/class-bolt-edit-admin-features.php:25
 msgid "Settings saved."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:36
+#: includes/admin/class-bolt-edit-admin-features.php:27
 msgid "Settings sections"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:37 includes/admin/class-bolt-edit-admin-features.php:46
+#: includes/admin/class-bolt-edit-admin-features.php:28 includes/admin/class-bolt-edit-admin-features.php:37
 msgid "Overview"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:46 includes/class-bolt-edit-admin.php:108
+#: includes/admin/class-bolt-edit-admin-features.php:37 includes/class-bolt-edit-admin.php:127
 msgid "Features"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:47
+#: includes/admin/class-bolt-edit-admin-features.php:38
 msgid "Everything you can set up in Bolt Edit, and where each part stands."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:66
-msgid "A calmer WordPress"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:67
-msgid "Give the people who edit their own website a calmer WordPress. Pick the users below. They keep their normal role."
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:69
-msgid "Who gets focus mode"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:70
-msgid "Administrators can't be added."
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:70
-msgid "Need a new user?"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:70
-msgid "Add one in Users"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:72
-msgid "Users with focus mode"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:74
-msgid "What they see"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:75
-msgid "These two settings apply to everyone selected above."
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:81
-msgid "Want to hide more menu items for them? You need a menu plugin for that."
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:87
-msgid "See what the AI built"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:88
-msgid "Dev mode adds a Dev button next to Edit on the website. Click an element to change its framework class and to check whether the CSS follows your framework. Dev mode works best when your framework classes start with a prefix. Agents that build with Bolt Edit add it for you."
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:90
-msgid "Who gets Dev mode"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:91
-msgid "Dev mode is for administrators only. Only the administrators below see the Dev button. Add yourself to try it."
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:93
-msgid "Users with Dev mode"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:93
-msgid "user has Dev mode"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:93
-msgid "users have Dev mode"
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:95
-msgid "Dev mode reads the page in your browser. Nothing is sent or stored."
-msgstr ""
-
-#: includes/admin/class-bolt-edit-admin-features.php:101
+#: includes/admin/class-bolt-edit-admin-features.php:61
 msgid "Hidden statuses"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:101 includes/admin/class-bolt-edit-admin-features.php:103
+#: includes/admin/class-bolt-edit-admin-features.php:61 includes/admin/class-bolt-edit-admin-features.php:63
 msgid "Show hidden status"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:103
+#: includes/admin/class-bolt-edit-admin-features.php:63
 msgid "By default, forms don't show the messages people see after they fill them out, like a thank-you or an error. Turn this on to see them too, and edit them with Bolt Edit."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:107 includes/admin/class-bolt-edit-admin-features.php:112
+#: includes/admin/class-bolt-edit-admin-features.php:67 includes/admin/class-bolt-edit-admin-features.php:72
 msgid "Contact us"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:107 includes/admin/class-bolt-edit-admin-features.php:112
+#: includes/admin/class-bolt-edit-admin-features.php:67 includes/admin/class-bolt-edit-admin-features.php:72
 msgid "Your name"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:107 includes/admin/class-bolt-edit-admin-features.php:112
+#: includes/admin/class-bolt-edit-admin-features.php:67 includes/admin/class-bolt-edit-admin-features.php:72
 msgid "Your email"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:107 includes/admin/class-bolt-edit-admin-features.php:112 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/class-bolt-edit-plugin.php:247
+#: includes/admin/class-bolt-edit-admin-features.php:67 includes/admin/class-bolt-edit-admin-features.php:72 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/class-bolt-edit-plugin.php:261
 msgid "Send"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-features.php:112
+#: includes/admin/class-bolt-edit-admin-features.php:72
 msgid "Thanks, your message is sent"
 msgstr ""
-
-#. translators: %d: number of users
-#: includes/admin/class-bolt-edit-admin-features.php:17 includes/admin/class-bolt-edit-admin-features.php:20
-#, php-format
-msgid "%d user"
-msgid_plural "%d users"
-msgstr[0] ""
-msgstr[1] ""
 
 #: includes/admin/class-bolt-edit-admin-get-started.php:20
 msgid "Marble & Oak"
@@ -537,7 +449,7 @@ msgstr ""
 msgid "For clients"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-get-started.php:70 includes/class-bolt-edit-admin.php:100
+#: includes/admin/class-bolt-edit-admin-get-started.php:70 includes/class-bolt-edit-admin.php:119
 msgid "How to use"
 msgstr ""
 
@@ -649,7 +561,7 @@ msgstr ""
 msgid "Copy clean-up prompt"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-get-started.php:122 includes/class-bolt-edit-pages.php:1079
+#: includes/admin/class-bolt-edit-admin-get-started.php:122 includes/class-bolt-edit-pages.php:1088
 msgid "Good to know"
 msgstr ""
 
@@ -703,6 +615,10 @@ msgstr ""
 msgid "%s starts them on the website, with a simple top bar instead of the full WordPress menu."
 msgstr ""
 
+#: includes/admin/class-bolt-edit-admin-get-started.php:141 includes/class-bolt-edit-access.php:314 includes/class-bolt-edit-admin.php:90
+msgid "Focus mode"
+msgstr ""
+
 #: includes/admin/class-bolt-edit-admin-get-started.php:141
 msgid "Focus mode starts them on the website, with a simple top bar instead of the full WordPress menu."
 msgstr ""
@@ -731,11 +647,11 @@ msgstr ""
 msgid "Edit saves the change. Comment sends you a private note about that exact spot."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-plugin.php:311 includes/class-bolt-edit-plugin.php:316
+#: includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:158 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-access.php:313 includes/class-bolt-edit-admin.php:89 includes/class-bolt-edit-plugin.php:255 includes/class-bolt-edit-plugin.php:305 includes/class-bolt-edit-plugin.php:326 includes/class-bolt-edit-plugin.php:331
 msgid "Comment"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-ai-instructions.php:421 includes/class-bolt-edit-plugin.php:257 includes/class-bolt-edit-plugin.php:263 includes/class-bolt-edit-plugin.php:328 includes/class-bolt-edit-plugin.php:382
+#: includes/admin/class-bolt-edit-admin-get-started.php:157 includes/admin/class-bolt-edit-admin-get-started.php:167 includes/class-bolt-edit-ai-instructions.php:421 includes/class-bolt-edit-plugin.php:271 includes/class-bolt-edit-plugin.php:277 includes/class-bolt-edit-plugin.php:343 includes/class-bolt-edit-plugin.php:397
 msgid "Save"
 msgstr ""
 
@@ -799,7 +715,7 @@ msgstr ""
 msgid "Fresh coffee"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-templates.php:38 includes/class-bolt-edit-admin.php:106 includes/class-bolt-edit-ai-instructions.php:37
+#: includes/admin/class-bolt-edit-admin-templates.php:38 includes/class-bolt-edit-admin.php:125 includes/class-bolt-edit-ai-instructions.php:37
 msgid "Templates"
 msgstr ""
 
@@ -901,107 +817,123 @@ msgstr[1] ""
 msgid "Save settings"
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-ui.php:71 includes/class-bolt-edit-plugin.php:243
-msgid "Saved"
+#: includes/class-bolt-edit-access.php:212 includes/class-bolt-edit-ai-instructions.php:272 includes/class-bolt-edit-client.php:234 includes/class-bolt-edit-notify.php:234
+msgid "You cannot change these settings."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-ui.php:73
-msgid "Search users by name or email"
+#: includes/class-bolt-edit-access.php:245 includes/class-bolt-edit-notify.php:277
+msgid "This user does not exist."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-ui.php:73
-msgid "Search users"
+#: includes/class-bolt-edit-access.php:252
+msgid "Administrators are always on the list."
 msgstr ""
 
-#: includes/admin/class-bolt-edit-admin-ui.php:76
-msgid "No users yet. Search above to add someone."
+#: includes/class-bolt-edit-access.php:258
+msgid "Administrators always have access."
 msgstr ""
 
-#: includes/class-bolt-edit-access.php:68
-msgid "Administrator and Editor"
+#: includes/class-bolt-edit-access.php:264
+msgid "This cannot be changed."
 msgstr ""
 
-#: includes/class-bolt-edit-access.php:71
-msgid "Administrators only"
+#: includes/class-bolt-edit-access.php:270 includes/class-bolt-edit-notify.php:283
+msgid "Nothing to do."
 msgstr ""
 
-#: includes/class-bolt-edit-access.php:78
-msgid "Who can edit"
+#: includes/class-bolt-edit-access.php:301
+msgid "Who can use Bolt Edit"
 msgstr ""
 
-#: includes/class-bolt-edit-access.php:79
-msgid "Choose which user roles may edit on the website: the Edit button and the comments. Roles that are off do not see it at all."
+#: includes/class-bolt-edit-access.php:302
+msgid "Administrators are always here. Add anyone else who works on the website and switch on what each of them may do. Nobody else sees Bolt Edit."
 msgstr ""
 
-#: includes/class-bolt-edit-access.php:81
-msgid "Administrator"
+#: includes/class-bolt-edit-access.php:305 includes/class-bolt-edit-notify.php:342
+msgid "Add a person: search by name or email"
 msgstr ""
 
-#: includes/class-bolt-edit-access.php:81
-msgid "Administrators always have access to front-end editing, so you can never lock yourself out. Dev mode is set per user. Administrators are also the only ones who see the Bolt Edit page in the dashboard."
+#: includes/class-bolt-edit-access.php:305
+msgid "Add a person"
 msgstr ""
 
-#: includes/class-bolt-edit-access.php:86
-msgid "Dynamic content"
+#: includes/class-bolt-edit-access.php:311
+msgid "Person"
 msgstr ""
 
-#: includes/class-bolt-edit-access.php:87
-msgid "Texts and images that Bolt Edit makes editable work for every role that is on. Dynamic content, like WooCommerce products, custom fields or menus, belongs to its own plugin, and that plugin decides who may edit it. If a role is not allowed to, the area still gets its outline on the website, but the popup tells them they do not have access. Give the role the permission that plugin needs. WooCommerce products, for example, need the Shop manager role."
+#: includes/class-bolt-edit-access.php:312 includes/class-bolt-edit-admin.php:88 includes/class-bolt-edit-plugin.php:275
+msgid "Edit content"
 msgstr ""
 
-#: includes/class-bolt-edit-access.php:88
-msgid "Every role on this site is listed. A role that is on gets access to Bolt Edit, whatever its other permissions are. Focus mode and Dev mode work on top of this: they are set per user."
+#: includes/class-bolt-edit-access.php:314
+msgid "When this person logs in, they go straight to the website instead of the WordPress dashboard, and they see a cleaner top bar."
 msgstr ""
 
-#. translators: %d: number of roles besides Administrator
-#: includes/class-bolt-edit-access.php:71
-#, php-format
-msgid "Administrator and %d role"
-msgid_plural "Administrator and %d roles"
-msgstr[0] ""
-msgstr[1] ""
-
-#: includes/class-bolt-edit-admin.php:46 includes/class-bolt-edit-admin.php:47 includes/class-bolt-edit-admin.php:120
-msgid "Bolt Edit"
+#: includes/class-bolt-edit-access.php:315 includes/class-bolt-edit-admin.php:91 includes/class-bolt-edit-dev.php:124
+msgid "Dev mode"
 msgstr ""
 
-#: includes/class-bolt-edit-admin.php:83
+#: includes/class-bolt-edit-access.php:315
+msgid "Adds a Dev button next to Edit on the website, to inspect elements and adjust spacing and framework classes."
+msgstr ""
+
+#: includes/class-bolt-edit-access.php:316 includes/class-bolt-edit-admin.php:95
 msgid "Remove"
 msgstr ""
 
-#: includes/class-bolt-edit-admin.php:83
-msgid "user has focus mode"
+#. translators: %d: number of people who may use Bolt Edit
+#: includes/class-bolt-edit-access.php:206 includes/class-bolt-edit-notify.php:229
+#, php-format
+msgid "%d person"
+msgid_plural "%d people"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-bolt-edit-admin.php:46 includes/class-bolt-edit-admin.php:47 includes/class-bolt-edit-admin.php:139
+msgid "Bolt Edit"
 msgstr ""
 
-#: includes/class-bolt-edit-admin.php:83
-msgid "users have focus mode"
-msgstr ""
-
-#: includes/class-bolt-edit-admin.php:83
-msgid "No users found"
-msgstr ""
-
-#: includes/class-bolt-edit-admin.php:83
-msgid "more. Keep typing to narrow it down."
-msgstr ""
-
-#: includes/class-bolt-edit-admin.php:83
-msgid "Could not save. Please try again."
+#: includes/class-bolt-edit-admin.php:93
+msgid "No access"
 msgstr ""
 
 #: includes/class-bolt-edit-admin.php:94
+msgid "Administrators always have access"
+msgstr ""
+
+#: includes/class-bolt-edit-admin.php:96
+msgid "Removed"
+msgstr ""
+
+#: includes/class-bolt-edit-admin.php:97
+msgid "Added"
+msgstr ""
+
+#: includes/class-bolt-edit-admin.php:98 includes/class-bolt-edit-plugin.php:257
+msgid "Saved"
+msgstr ""
+
+#: includes/class-bolt-edit-admin.php:99
+msgid "No users found"
+msgstr ""
+
+#: includes/class-bolt-edit-admin.php:100
+msgid "Could not save. Please try again."
+msgstr ""
+
+#: includes/class-bolt-edit-admin.php:113
 msgid "You do not have permission to view this page."
 msgstr ""
 
-#: includes/class-bolt-edit-admin.php:98
+#: includes/class-bolt-edit-admin.php:117
 msgid "Change log"
 msgstr ""
 
-#: includes/class-bolt-edit-admin.php:107 includes/class-bolt-edit-ai-instructions.php:375 includes/class-bolt-edit-ai-instructions.php:432
+#: includes/class-bolt-edit-admin.php:126 includes/class-bolt-edit-ai-instructions.php:375 includes/class-bolt-edit-ai-instructions.php:432
 msgid "AI instructions"
 msgstr ""
 
-#: includes/class-bolt-edit-admin.php:130
+#: includes/class-bolt-edit-admin.php:149
 msgid "Open Bolt Edit"
 msgstr ""
 
@@ -1090,7 +1022,7 @@ msgid "AI-built sections often look fine on a desktop and break on a phone."
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:67
-msgid "Every section works from 360 px wide, and the mobile menu works with touch and keyboard. The focus outline stays visible and animations respect visitors who want less motion."
+msgid "Every section works from 360 px wide, and the mobile menu works with touch and keyboard. The focus outline stays visible, animations respect visitors who want less motion, text keeps enough contrast, and forms and images get labels and alt text."
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:68
@@ -1183,10 +1115,6 @@ msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:105
 msgid "Example: Keep the contact form plugin we use now."
-msgstr ""
-
-#: includes/class-bolt-edit-ai-instructions.php:272 includes/class-bolt-edit-client.php:278 includes/class-bolt-edit-client.php:337 includes/class-bolt-edit-dev.php:158
-msgid "You cannot change these settings."
 msgstr ""
 
 #: includes/class-bolt-edit-ai-instructions.php:343
@@ -1297,119 +1225,91 @@ msgstr ""
 msgid "Too many class changes. Make them in the theme first."
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:80
-msgid "Simple top bar"
-msgstr ""
-
-#: includes/class-bolt-edit-client.php:80
-msgid "Only Dashboard (or Back to website) and Log out. Off shows the normal WordPress top bar."
-msgstr ""
-
-#: includes/class-bolt-edit-client.php:81
-msgid "Start on the website"
-msgstr ""
-
-#: includes/class-bolt-edit-client.php:81
-msgid "After logging in, these users land on the website instead of the dashboard."
-msgstr ""
-
-#: includes/class-bolt-edit-client.php:171
+#: includes/class-bolt-edit-client.php:148
 msgid "You are logged out."
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:171
+#: includes/class-bolt-edit-client.php:148
 msgid "You can now view the website without Bolt Edit."
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:171 includes/class-bolt-edit-client.php:213
+#: includes/class-bolt-edit-client.php:148 includes/class-bolt-edit-client.php:190
 msgid "Back to website"
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:213
+#: includes/class-bolt-edit-client.php:190
 msgid "Dashboard"
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:221
+#: includes/class-bolt-edit-client.php:198
 msgid "Log out"
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:249
+#: includes/class-bolt-edit-client.php:226
 msgid "Move to trash"
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:249
+#: includes/class-bolt-edit-client.php:226
 msgid "Keep editing"
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:249
+#: includes/class-bolt-edit-client.php:226
 msgid "Move this content to trash?"
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:249
+#: includes/class-bolt-edit-client.php:226
 msgid "You can restore it from the trash later."
 msgstr ""
 
-#: includes/class-bolt-edit-client.php:262
-msgid "This role has no access to Bolt Edit. Change it under Features, Access."
-msgstr ""
-
-#: includes/class-bolt-edit-client.php:315 includes/class-bolt-edit-dev.php:204
-msgid "This user cannot be added."
-msgstr ""
-
-#: includes/class-bolt-edit-client.php:321 includes/class-bolt-edit-dev.php:210
-msgid "Nothing to do."
-msgstr ""
-
-#: includes/class-bolt-edit-comments.php:109 includes/class-bolt-edit-comments.php:129 includes/class-bolt-edit-comments.php:156 includes/class-bolt-edit-comments.php:238
+#: includes/class-bolt-edit-comments.php:110 includes/class-bolt-edit-comments.php:130 includes/class-bolt-edit-comments.php:157 includes/class-bolt-edit-comments.php:245
 msgid "This comment could not be found."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:112
+#: includes/class-bolt-edit-comments.php:113
 msgid "You can only delete your own comments."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:117
+#: includes/class-bolt-edit-comments.php:118
 msgid "The comment could not be deleted. Please try again."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:132
+#: includes/class-bolt-edit-comments.php:133
 msgid "You can only edit your own comments."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:136 includes/class-bolt-edit-comments.php:203
+#: includes/class-bolt-edit-comments.php:137 includes/class-bolt-edit-comments.php:204
 msgid "Write a comment of up to 5,000 characters."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:145 includes/class-bolt-edit-comments.php:222
+#: includes/class-bolt-edit-comments.php:146 includes/class-bolt-edit-comments.php:223
 msgid "The comment could not be saved. Please try again."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:165
+#: includes/class-bolt-edit-comments.php:166
 msgid "Choose a page on this website."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:170
+#: includes/class-bolt-edit-comments.php:171
 msgid "Comments belong on the frontend website."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:212
+#: includes/class-bolt-edit-comments.php:213
 msgid "Select an element to attach your comment."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:242
+#: includes/class-bolt-edit-comments.php:249
 msgid "The comment status could not be saved."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:252
+#: includes/class-bolt-edit-comments.php:259
 msgid "You cannot resolve comments."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:367 includes/class-bolt-edit-comments.php:406
+#: includes/class-bolt-edit-comments.php:374 includes/class-bolt-edit-comments.php:413
 msgid "You cannot change comments."
 msgstr ""
 
-#: includes/class-bolt-edit-comments.php:391
+#: includes/class-bolt-edit-comments.php:398
 msgid "You cannot delete comments."
 msgstr ""
 
@@ -1425,7 +1325,7 @@ msgstr ""
 msgid "Copy selector"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:122 includes/class-bolt-edit-plugin.php:262 includes/class-bolt-edit-plugin.php:313
+#: includes/class-bolt-edit-dev.php:122 includes/class-bolt-edit-plugin.php:276 includes/class-bolt-edit-plugin.php:328
 msgid "Close"
 msgstr ""
 
@@ -1477,7 +1377,7 @@ msgstr ""
 msgid "Consistency check"
 msgstr ""
 
-#: includes/class-bolt-edit-dev.php:136 includes/class-bolt-edit-plugin.php:242
+#: includes/class-bolt-edit-dev.php:136 includes/class-bolt-edit-plugin.php:256
 msgid "Done"
 msgstr ""
 
@@ -1533,7 +1433,7 @@ msgstr ""
 msgid "Only the first 1500 text elements were checked."
 msgstr ""
 
-#: includes/class-bolt-edit-fields.php:123 includes/class-bolt-edit-plugin.php:150
+#: includes/class-bolt-edit-fields.php:123 includes/class-bolt-edit-plugin.php:158
 msgid "This content field is no longer available."
 msgstr ""
 
@@ -1563,11 +1463,131 @@ msgstr ""
 msgid "Keep this text to %d characters or fewer."
 msgstr ""
 
+#: includes/class-bolt-edit-notify.php:53
+msgid "Page content"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:95
+msgid "Home"
+msgstr ""
+
+#. translators: %s: first name of the person who gets the email
+#: includes/class-bolt-edit-notify.php:155
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#. translators: 1: person, 2: page title, 3: comment
+#: includes/class-bolt-edit-notify.php:159
+#, php-format
+msgid "%1$s commented on %2$s: \"%3$s\""
+msgstr ""
+
+#. translators: 1: person, 2: name of the text or image, 3: page title
+#: includes/class-bolt-edit-notify.php:162
+#, php-format
+msgid "%1$s edited \"%2$s\" on %3$s"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:167
+msgid "See every change and comment in Bolt Edit:"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:202
+msgid "A mail plugin"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:229
+msgid "Nobody yet"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-bolt-edit-notify.php:305
+#, php-format
+msgid "%s: test email from Bolt Edit"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:305
+msgid "This is a test. If you can read this, Bolt Edit can email you about edits and comments on your website."
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:307
+msgid "The email could not be sent. Check your SMTP plugin."
+msgstr ""
+
+#. translators: %s: email addresses
+#: includes/class-bolt-edit-notify.php:310
+#, php-format
+msgid "Test email sent to %s"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:331
+msgid "Email updates"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:332
+msgid "Email people when someone edits a text or image, or leaves a comment, on the website."
+msgstr ""
+
+#. translators: %s: name of the mail plugin
+#: includes/class-bolt-edit-notify.php:335
+#, php-format
+msgid "%s is active"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:335
+msgid "Emails go out through your mail server."
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:335 includes/class-bolt-edit-notify.php:337
+msgid "Send test email"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:337
+msgid "No SMTP plugin found"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:337
+msgid "Without one, WordPress emails often never arrive or land in spam. That is not Bolt Edit: your website needs a mail connection. Install an SMTP plugin such as FluentSMTP or WP Mail SMTP and connect it to your email provider."
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:340
+msgid "Who gets an email"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:342
+msgid "Add a person who gets emails"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:345
+msgid "Nobody gets an email yet."
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:346
+msgid "People who get emails"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:348 includes/class-bolt-edit-notify.php:348
+msgid "Bundle into one email"
+msgstr ""
+
+#: includes/class-bolt-edit-notify.php:348
+msgid "At most one email every 6 hours, with all new edits and comments in it."
+msgstr ""
+
+#. translators: 1: site name, 2: number of changes
+#: includes/class-bolt-edit-notify.php:147
+#, php-format
+msgid "%1$s: %2$d update on your website"
+msgid_plural "%1$s: %2$d updates on your website"
+msgstr[0] ""
+msgstr[1] ""
+
 #: includes/class-bolt-edit-pages.php:114
 msgid "Heading"
 msgstr ""
 
-#: includes/class-bolt-edit-pages.php:115 includes/class-bolt-edit-plugin.php:363
+#: includes/class-bolt-edit-pages.php:115 includes/class-bolt-edit-plugin.php:378
 msgid "Text"
 msgstr ""
 
@@ -1609,179 +1629,175 @@ msgstr ""
 msgid "Fill in a text."
 msgstr ""
 
-#: includes/class-bolt-edit-pages.php:976
+#: includes/class-bolt-edit-pages.php:985
 msgid "Choose an image."
 msgstr ""
 
-#: includes/class-bolt-edit-pages.php:1074
+#: includes/class-bolt-edit-pages.php:1083
 msgid "For existing websites"
 msgstr ""
 
-#: includes/class-bolt-edit-pages.php:1075
+#: includes/class-bolt-edit-pages.php:1084
 msgid "Use Bolt Edit on a website with a normal theme, such as Astra with Spectra. Click Edit on a page to change its texts and images. The change is saved in the WordPress page itself, so it stays when Bolt Edit is turned off."
 msgstr ""
 
-#: includes/class-bolt-edit-pages.php:1077 includes/class-bolt-edit-pages.php:1077
+#: includes/class-bolt-edit-pages.php:1086 includes/class-bolt-edit-pages.php:1086
 msgid "Edit regular pages"
 msgstr ""
 
-#: includes/class-bolt-edit-pages.php:1077
+#: includes/class-bolt-edit-pages.php:1086
 msgid "Makes the headings, texts, buttons and images in the content of pages and posts clickable. Off leaves Bolt Edit as it is."
 msgstr ""
 
-#: includes/class-bolt-edit-pages.php:1080
+#: includes/class-bolt-edit-pages.php:1089
 msgid "It works for pages made with the WordPress block editor. The header, footer, menus, widgets and forms, and pages made with Elementor or another pagebuilder, are left alone."
 msgstr ""
 
-#: includes/class-bolt-edit-pages.php:1081
+#: includes/class-bolt-edit-pages.php:1090
 msgid "Every change becomes a revision of the page, so you can always go back. Someone also needs permission in WordPress to edit the page."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:244
+#: includes/class-bolt-edit-plugin.php:258
 msgid "Something went wrong. Please try again."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:245 includes/template-functions.php:127
+#: includes/class-bolt-edit-plugin.php:259 includes/template-functions.php:127
 msgid "Choose image"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:246
+#: includes/class-bolt-edit-plugin.php:260
 msgid "Use image"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:248
+#: includes/class-bolt-edit-plugin.php:262
 msgid "Comment posted"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:249
+#: includes/class-bolt-edit-plugin.php:263
 msgid "Comment updated"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:250
+#: includes/class-bolt-edit-plugin.php:264
 msgid "Open"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:251
+#: includes/class-bolt-edit-plugin.php:265
 msgid "Resolved"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:252
+#: includes/class-bolt-edit-plugin.php:266
 msgid "edited"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:254
+#: includes/class-bolt-edit-plugin.php:268
 msgid "Click again to delete"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:255
+#: includes/class-bolt-edit-plugin.php:269
 msgid "Comment deleted"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:256
+#: includes/class-bolt-edit-plugin.php:270
 msgid "Write a comment first."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:258
+#: includes/class-bolt-edit-plugin.php:272
 msgid "Page section"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:259
+#: includes/class-bolt-edit-plugin.php:273
 msgid "The original element has changed. This comment is still saved with its page context."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:260
+#: includes/class-bolt-edit-plugin.php:274
 msgid "Select the text you want to turn into a link first."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:261
-msgid "Edit content"
-msgstr ""
-
-#: includes/class-bolt-edit-plugin.php:264
+#: includes/class-bolt-edit-plugin.php:278
 msgid "Edit in the editor"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:265 includes/class-bolt-edit-plugin.php:321
+#: includes/class-bolt-edit-plugin.php:279 includes/class-bolt-edit-plugin.php:336
 msgid "Edit this content"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:265
+#: includes/class-bolt-edit-plugin.php:279
 msgid "Editable in the editor"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:266
+#: includes/class-bolt-edit-plugin.php:280
 msgid "Loading editor..."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:267
+#: includes/class-bolt-edit-plugin.php:281
 msgid "Updating..."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:268
+#: includes/class-bolt-edit-plugin.php:282
 msgid "You have unsaved changes. Close without saving?"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:269
+#: includes/class-bolt-edit-plugin.php:283
 msgid "Open in dashboard"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:309
+#: includes/class-bolt-edit-plugin.php:324
 msgid "Selected element action"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:316
+#: includes/class-bolt-edit-plugin.php:331
 msgid "Write a comment"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:317
+#: includes/class-bolt-edit-plugin.php:332
 msgid "Private feedback for your site team. This does not change the page."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:320
+#: includes/class-bolt-edit-plugin.php:335
 msgid "You do not have access to edit this. It is managed by another plugin. Ask an administrator if you need to change it."
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:327
+#: includes/class-bolt-edit-plugin.php:342
 msgid "Edit your comment"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:336
+#: includes/class-bolt-edit-plugin.php:351
 msgid "Formatting"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:339
+#: includes/class-bolt-edit-plugin.php:354
 msgid "Bold"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:340
+#: includes/class-bolt-edit-plugin.php:355
 msgid "Italic"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:341 includes/class-bolt-edit-plugin.php:367
+#: includes/class-bolt-edit-plugin.php:356 includes/class-bolt-edit-plugin.php:382
 msgid "Link"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:342
+#: includes/class-bolt-edit-plugin.php:357
 msgid "Bulleted list"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:343
+#: includes/class-bolt-edit-plugin.php:358
 msgid "Numbered list"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:355 includes/class-bolt-edit-plugin.php:368
+#: includes/class-bolt-edit-plugin.php:370 includes/class-bolt-edit-plugin.php:383
 msgid "https://example.com or /contact"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:355
+#: includes/class-bolt-edit-plugin.php:370
 msgid "Link address"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:357
+#: includes/class-bolt-edit-plugin.php:372
 msgid "Apply"
 msgstr ""
 
-#: includes/class-bolt-edit-plugin.php:376
+#: includes/class-bolt-edit-plugin.php:391
 msgid "Replace image"
 msgstr ""
 

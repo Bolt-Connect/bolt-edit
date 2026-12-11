@@ -1294,3 +1294,39 @@ html {
 .bolt-edit-admin__record--leaving{opacity:0;transition:opacity .2s}
 .bolt-edit-admin__edit[disabled]{opacity:.5;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.bolt-edit-admin__record--leaving{transition:none}}
+
+/* Features, Access: one row per person with four switches. Notifications: who gets emails. */
+.bolt-edit-people{width:100%;margin-top:20px;border-collapse:collapse;table-layout:fixed}
+.bolt-edit-people col.bolt-edit-people__toggle{width:96px}
+.bolt-edit-people col.bolt-edit-people__end{width:40px}
+.bolt-edit-people th{padding:0 4px 10px;color:var(--bolt-edit-muted);font-size:12px;font-weight:600;text-align:center;white-space:nowrap}
+.bolt-edit-people td{padding:10px 4px;border-top:1px solid var(--bolt-edit-border);text-align:center;vertical-align:middle}
+.bolt-edit-people th:first-child,.bolt-edit-people td:first-child{padding-left:0;text-align:left}
+.bolt-edit-people th:last-child,.bolt-edit-people td:last-child{padding-right:0;text-align:right}
+.bolt-edit-people__person{display:flex;align-items:center;gap:10px;min-width:0}
+.bolt-edit-people .bolt-edit-focus__who small.bolt-edit-people__noaccess{color:#b32d2e}
+.bolt-edit-people__lock{display:inline-grid;place-items:center;width:32px;height:32px;color:var(--bolt-edit-faint)}
+.bolt-edit-people__lock svg,.bolt-edit-icon-button svg,.bolt-edit-mailcheck svg{width:16px;height:16px}
+.bolt-edit-setting-switch.bolt-edit-setting-switch--small{flex-basis:36px;width:36px;height:20px;vertical-align:middle}
+.bolt-edit-setting-switch--small .bolt-edit-setting-switch__track::after{top:3px;left:3px;width:14px;height:14px}
+.bolt-edit-setting-switch--small input:checked + .bolt-edit-setting-switch__track::after{transform:translateX(16px)}
+.bolt-edit-wrap .bolt-edit-setting-switch input:disabled{cursor:default}
+.bolt-edit-setting-switch input:disabled + .bolt-edit-setting-switch__track{opacity:.4}
+.bolt-edit-icon-button{display:inline-grid;place-items:center;width:32px;height:32px;margin:0;padding:0;border:0;border-radius:6px;background:none;color:var(--bolt-edit-muted);cursor:pointer}
+.bolt-edit-icon-button:hover,.bolt-edit-icon-button:focus-visible{background:var(--bolt-edit-subtle);color:#b32d2e;outline:none}
+.bolt-edit-info{position:relative;display:inline-grid;place-items:center;width:16px;height:16px;margin:0 0 0 4px;padding:0;border:0;background:none;color:var(--bolt-edit-faint);vertical-align:-3px;cursor:help}
+.bolt-edit-info svg{width:16px;height:16px}
+.bolt-edit-info::after{content:attr(data-tip);position:absolute;right:-8px;bottom:calc(100% + 8px);z-index:10;width:240px;padding:8px 10px;border-radius:6px;background:var(--bolt-edit-ink);color:#fff;font-size:12px;font-weight:400;line-height:1.45;text-align:left;white-space:normal;opacity:0;pointer-events:none;transition:opacity .15s}
+.bolt-edit-info:hover,.bolt-edit-info:focus-visible{color:var(--bolt-edit-accent);outline:none}
+.bolt-edit-info:hover::after,.bolt-edit-info:focus-visible::after{opacity:1}
+.bolt-edit-mailcheck{display:flex;align-items:flex-start;gap:10px;margin:0 0 8px;padding:12px 14px;border-radius:8px;font-size:13px;line-height:1.55}
+.bolt-edit-mailcheck svg{flex:none;margin-top:2px}
+.bolt-edit-mailcheck strong{display:block;margin-bottom:2px}
+.bolt-edit-mailcheck.is-ok{background:#f5f0ff;color:var(--bolt-edit-ink)}
+.bolt-edit-mailcheck.is-missing{background:#fcf6e6;color:#6b4300}
+.bolt-edit-wrap .bolt-edit-mailcheck__test{margin-left:auto;background:#fff;font:inherit;font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer}
+.bolt-edit-card .bolt-edit-notify__empty{margin:12px 0 0;color:var(--bolt-edit-muted);font-size:13px}
+.bolt-edit-notify__list li .bolt-edit-focus__who{flex:1}
+.bolt-edit-notify__bundle{margin-top:28px}
+@media (prefers-reduced-motion:reduce){.bolt-edit-info::after{transition:none}}
+@media (max-width:782px){.bolt-edit-people col.bolt-edit-people__toggle{width:64px}.bolt-edit-people th{white-space:normal}.bolt-edit-mailcheck{flex-wrap:wrap}.bolt-edit-wrap .bolt-edit-mailcheck__test{margin-left:26px}}

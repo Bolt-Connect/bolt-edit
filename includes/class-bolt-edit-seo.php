@@ -131,7 +131,21 @@ final class Bolt_Edit_SEO {
 			return '';
 		}
 
-		if ( ! current_user_can( 'edit_post', $post->ID ) || '' !== trim( wp_strip_all_tags( (string) $post->post_content ) ) ) {
+		if ( ! current_user_can( 'edit_post', $post->ID ) ) {
+			return '';
+		}
+
+		// Pages with no editor text always get the bridge. Pages with only a short description (properties, team members, products) get it too,
+		// because the real content lives in the theme. Pages with a full article in the editor keep their own text.
+		$editor_words = str_word_count( wp_strip_all_tags( (string) $post->post_content ) );
+
+		/**
+		 * The most editor words a page can have and still get the rendered page text. Default 300.
+		 *
+		 * @param int     $max_words Word limit.
+		 * @param WP_Post $post      The page being edited.
+		 */
+		if ( $editor_words > (int) apply_filters( 'bolt_edit_seo_bridge_max_words', 300, $post ) ) {
 			return '';
 		}
 

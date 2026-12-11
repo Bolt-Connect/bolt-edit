@@ -23,8 +23,10 @@
 		'settings-overview': { tab: 'settings', sub: 'overview' },
 		'settings-access': { tab: 'settings', sub: 'access' },
 		'settings-pages': { tab: 'settings', sub: 'pages' },
-		'settings-focus': { tab: 'settings', sub: 'focus' },
-		'settings-dev': { tab: 'settings', sub: 'dev' },
+		'settings-notify': { tab: 'settings', sub: 'notify' },
+		// Focus mode and Dev mode are part of Access now.
+		'settings-focus': { tab: 'settings', sub: 'access' },
+		'settings-dev': { tab: 'settings', sub: 'access' },
 		'settings-framework': { tab: 'ai-instructions', sub: 'cleanup' },
 		'settings-hidden': { tab: 'settings', sub: 'hidden' },
 		'settings-updates': { tab: 'settings', sub: 'updates' },

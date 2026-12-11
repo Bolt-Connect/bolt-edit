@@ -59,8 +59,9 @@ final class Bolt_Edit_Comments {
 		}
 	}
 
+	/** Whether the current visitor may comment: Comment is on for them under Features, Access. */
 	public static function can_comment() {
-		return Bolt_Edit_Plugin::can_edit();
+		return is_user_logged_in() && Bolt_Edit_Access::can( 'comment' ) && Bolt_Edit_Plugin::is_default_language();
 	}
 
 	public static function register_routes() {
@@ -223,6 +224,12 @@ final class Bolt_Edit_Comments {
 		}
 		$values['comment_id'] = $wpdb->insert_id;
 		$values['resolved_at'] = null;
+		/**
+		 * Fires after a comment is saved on the website.
+		 *
+		 * @param array $values The saved comment.
+		 */
+		do_action( 'bolt_edit_comment_created', $values );
 		return new WP_REST_Response( self::serialise( (object) $values ), 201 );
 	}
 

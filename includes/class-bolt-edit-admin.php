@@ -79,8 +79,27 @@ final class Bolt_Edit_Admin {
 			true
 		);
 		if ( Bolt_Edit_Client::can_manage() ) {
-			wp_enqueue_script( 'bolt-edit-focus', BOLT_EDIT_PLUGIN_URL . 'admin/js/focus.js', array(), Bolt_Edit_Plugin::asset_version( 'admin/js/focus.js' ), true );
-			wp_localize_script( 'bolt-edit-focus', 'boltEditFocus', array( 'remove' => __( 'Remove', 'bolt-edit' ), 'one' => __( 'user has focus mode', 'bolt-edit' ), 'many' => __( 'users have focus mode', 'bolt-edit' ), 'noMatch' => __( 'No users found', 'bolt-edit' ), 'more' => __( 'more. Keep typing to narrow it down.', 'bolt-edit' ), 'error' => __( 'Could not save. Please try again.', 'bolt-edit' ) ) );
+			wp_enqueue_script( 'bolt-edit-access', BOLT_EDIT_PLUGIN_URL . 'admin/js/access.js', array(), Bolt_Edit_Plugin::asset_version( 'admin/js/access.js' ), true );
+			wp_localize_script(
+				'bolt-edit-access',
+				'boltEditAccess',
+				array(
+					'columns'   => array(
+						'edit'    => __( 'Edit content', 'bolt-edit' ),
+						'comment' => __( 'Comment', 'bolt-edit' ),
+						'focus'   => __( 'Focus mode', 'bolt-edit' ),
+						'dev'     => __( 'Dev mode', 'bolt-edit' ),
+					),
+					'noAccess'  => __( 'No access', 'bolt-edit' ),
+					'adminLock' => __( 'Administrators always have access', 'bolt-edit' ),
+					'remove'    => __( 'Remove', 'bolt-edit' ),
+					'removed'   => __( 'Removed', 'bolt-edit' ),
+					'added'     => __( 'Added', 'bolt-edit' ),
+					'saved'     => __( 'Saved', 'bolt-edit' ),
+					'noMatch'   => __( 'No users found', 'bolt-edit' ),
+					'error'     => __( 'Could not save. Please try again.', 'bolt-edit' ),
+				)
+			);
 		}
 	}
 

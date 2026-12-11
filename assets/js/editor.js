@@ -38,6 +38,9 @@
 	}
 
 	const modeButtons = Array.from( popup.querySelectorAll( '[data-bolt-edit-mode]' ) );
+	// What this person may do, as set under Features, Access.
+	const canEdit = window.boltEditEditor.canEdit !== false;
+	const canComment = window.boltEditEditor.canComment !== false;
 	const commentEditor = popup.querySelector( '[data-bolt-edit-comment-editor]' );
 	const commentInput = popup.querySelector( '[data-bolt-edit-comment-input]' );
 	const managedEditor = popup.querySelector( '[data-bolt-edit-managed-editor]' );
@@ -458,7 +461,7 @@
 
 		selectedField = field;
 		popupLabel.textContent = targetLabel( field );
-		modeButtons.forEach( button => { button.hidden = button.dataset.boltEditMode === 'edit' && ! field.matches( '[data-bolt-edit-field], [data-bolt-edit-managed]' ); } );
+		modeButtons.forEach( button => { button.hidden = button.dataset.boltEditMode === 'edit' ? ( ! canEdit || ! field.matches( '[data-bolt-edit-field], [data-bolt-edit-managed]' ) ) : ! canComment; } );
 		commentInput.value = '';
 		if ( ! commentTarget ) { commentTarget = anchorTarget( field ); }
 		popupMode = 'edit';
@@ -935,7 +938,8 @@
 	} );
 	const selectableTarget = ( element ) => {
 		if ( ! ( element instanceof Element ) || element.closest( '.bolt-edit-ui, #wpadminbar, .media-modal, .media-modal-backdrop, script, style, iframe' ) ) { return null; }
-		return element.closest( '[data-bolt-edit-field]' ) || element.closest( '[data-bolt-edit-managed]' ) || element;
+		// Without comments, only editable content can be picked.
+		return element.closest( '[data-bolt-edit-field]' ) || element.closest( '[data-bolt-edit-managed]' ) || ( canComment ? element : null );
 	};
 
 	const targetLabel = ( element ) => {

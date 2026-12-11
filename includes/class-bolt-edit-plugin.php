@@ -48,15 +48,14 @@ final class Bolt_Edit_Plugin {
 	}
 
 	/**
-	 * Whether the current visitor may use Bolt Edit.
+	 * Whether the current visitor may edit content with Bolt Edit.
 	 *
-	 * Administrators and Editors by default, or the roles chosen under Features, Access. Without a choice, Contributors and Authors are left out, as they have
-	 * `edit_posts` but not `edit_pages`, so they are left out.
+	 * Administrators always may. Everyone else needs Edit content switched on under Features, Access.
 	 *
 	 * @return bool
 	 */
 	public static function can_edit() {
-		$can_edit = is_user_logged_in() && Bolt_Edit_Access::allows( wp_get_current_user() ) && self::is_default_language();
+		$can_edit = is_user_logged_in() && Bolt_Edit_Access::can( 'edit' ) && self::is_default_language();
 
 		/**
 		 * Filter who may open Bolt Edit and save content.
@@ -64,6 +63,15 @@ final class Bolt_Edit_Plugin {
 		 * @param bool $can_edit Whether the current user may edit.
 		 */
 		return (bool) apply_filters( 'bolt_edit_can_edit', $can_edit );
+	}
+
+	/**
+	 * Whether the current visitor sees Bolt Edit on the website: they may edit, comment, or both.
+	 *
+	 * @return bool
+	 */
+	public static function can_use() {
+		return self::can_edit() || Bolt_Edit_Comments::can_comment();
 	}
 
 	/**
@@ -204,11 +212,15 @@ final class Bolt_Edit_Plugin {
 		if ( self::in_iframe() ) {
 			return;
 		}
-		if ( ! self::can_edit() ) {
+		if ( ! self::can_use() ) {
 			return;
 		}
+		$can_edit    = self::can_edit();
+		$can_comment = Bolt_Edit_Comments::can_comment();
 
-		wp_enqueue_media();
+		if ( $can_edit ) {
+			wp_enqueue_media();
+		}
 
 		wp_enqueue_style(
 			'bolt-edit-editor',
@@ -232,13 +244,15 @@ final class Bolt_Edit_Plugin {
 				'restUrl' => esc_url_raw( rest_url( 'bolt-edit/v1/fields/' ) ),
 				'nonce'   => wp_create_nonce( 'wp_rest' ),
 				'pageId'  => get_queried_object_id(),
-				'commentsUrl' => esc_url_raw( rest_url( 'bolt-edit/v1/comments' ) ),
+				'commentsUrl' => $can_comment ? esc_url_raw( rest_url( 'bolt-edit/v1/comments' ) ) : '',
+				'canEdit'     => $can_edit,
+				'canComment'  => $can_comment,
 				'clientMode' => Bolt_Edit_Client::clean_admin(),
 				'popupEditing' => Bolt_Edit_Modal::enabled(),
 				// Swapping a region in place only suits themes that restart their own scripts, so a reload is the default.
 				'regionSwap' => (bool) apply_filters( 'bolt_edit_region_swap', false ),
 				'labels'  => array(
-					'openLabel'   => __( 'Edit', 'bolt-edit' ),
+					'openLabel'   => $can_edit ? __( 'Edit', 'bolt-edit' ) : __( 'Comment', 'bolt-edit' ),
 					'closeLabel'  => Bolt_Edit_Dev::allowed() ? __( 'Edit', 'bolt-edit' ) : __( 'Done', 'bolt-edit' ),
 					'saved'       => __( 'Saved', 'bolt-edit' ),
 					'error'       => __( 'Something went wrong. Please try again.', 'bolt-edit' ),
@@ -281,14 +295,15 @@ final class Bolt_Edit_Plugin {
 		if ( self::in_iframe() ) {
 			return;
 		}
-		if ( ! self::can_edit() ) {
+		if ( ! self::can_use() ) {
 			return;
 		}
+		$can_edit = self::can_edit();
 		?>
 		<div class="bolt-edit-ui bolt-edit-toolbar" data-bolt-edit-toolbar hidden>
 			<button class="bolt-edit-toolbar__select" type="button" data-bolt-edit-toggle aria-pressed="false">
-				<span data-bolt-edit-toggle-label><?php esc_html_e( 'Edit', 'bolt-edit' ); ?></span>
-				<span class="dashicons dashicons-edit" aria-hidden="true"></span>
+				<span data-bolt-edit-toggle-label><?php echo esc_html( $can_edit ? __( 'Edit', 'bolt-edit' ) : __( 'Comment', 'bolt-edit' ) ); ?></span>
+				<span class="dashicons <?php echo esc_attr( $can_edit ? 'dashicons-edit' : 'dashicons-admin-comments' ); ?>" aria-hidden="true"></span>
 			</button>
 		</div>
 
