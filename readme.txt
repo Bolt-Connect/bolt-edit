@@ -31,13 +31,14 @@ It is made for custom WordPress themes built by an AI coding agent such as Codex
 * **AI instructions:** default rules for front-end editing, templates, content, design system, mobile, speed, safety, SEO and checks. Add your own rules per topic. A connected agent reads everything itself with the `bolt-edit/get-instructions` ability.
 * **Clean-up prompt:** one prompt that makes your agent check the whole site against the instructions and fix what slipped, ending with a short summary in plain words
 * **Dev mode:** inspect the classes on any element, spot hard-coded values and adjust spacing with your own design system
+* **Regular pages:** edit texts, buttons and images in block editor pages of an existing website. Off by default.
 * **Templates:** see every template of the theme and where it is used
 * **Change log:** who changed what, where and when, with before and after
 * Works with your SEO plugin: Rank Math, Yoast SEO and SEOPress get the text of your real pages for their content checks, also when you install them later
 
 **Good to know**
 
-* **Your website stays fast.** Bolt Edit only loads for people who are logged in and allowed to edit. Visitors never load it.
+* **Your website stays fast.** Bolt Edit only loads for logged-in people who may edit or comment. Visitors never load it.
 * **Turning Bolt Edit off is safe.** Your agent builds a normal WordPress theme, so every page keeps showing its content without Bolt Edit.
 * **A theme you can hand over.** One design system, real WordPress pages and images in the Media Library, so another developer can keep building.
 
@@ -64,7 +65,7 @@ Administrators always. Add anyone else under **Bolt Edit → Features → Access
 
 = Does Bolt Edit make my website slower? =
 
-No. Visitors never load Bolt Edit. The editing tools only load for people who are logged in and allowed to edit.
+No. Visitors never load Bolt Edit. The editing tools only load for logged-in people who may edit or comment.
 
 = What happens when I turn Bolt Edit off? =
 

@@ -21,7 +21,8 @@ Bolt Edit is made for custom WordPress themes built by an AI coding agent such a
 - AI instructions per topic, with your own additions. A connected agent reads them with the `bolt-edit/get-instructions` ability.
 - A clean-up prompt that checks the whole site against the instructions.
 - Dev mode: inspect classes, spot hard-coded values and adjust spacing.
-- Templates overview, change log and access per role.
+- Regular pages: edit texts, buttons and images in block editor pages of an existing website. Off by default.
+- Templates overview, change log and access per person.
 - Works with your SEO plugin: Rank Math, Yoast SEO and SEOPress get the text of your real pages for their content checks.
 
 Visitors never load Bolt Edit, so it does not make your website slower.
@@ -82,6 +83,6 @@ GPL-2.0-or-later. See [LICENSE](LICENSE).
 
 Published stable releases appear in WordPress plugin updates. No GitHub token or wp-config.php change is needed. Use **Bolt Edit → Features → Plugin updates → Check for updates** to refresh immediately. Automatic updates follow your WordPress choice. Updates preserve content, comments, and settings.
 
-For a release, bump the plugin version (header and `BOLT_EDIT_VERSION`) and readme stable tag, commit the changes, and publish a matching stable GitHub release such as `v1.1.1`. Attach an installable ZIP containing the `bolt-edit/` folder.
+For a release, bump the plugin version (header and `BOLT_EDIT_VERSION`) and readme stable tag, commit the changes, and publish a stable GitHub release with the matching tag (`v` plus the version number). Attach an installable ZIP containing the `bolt-edit/` folder.
 
 Developed and maintained by [Bolt Connect](https://boltconnect.nl).
