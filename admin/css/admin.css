@@ -1322,7 +1322,7 @@ html {
 .bolt-edit-mailcheck{display:flex;align-items:flex-start;gap:10px;margin:0 0 8px;padding:12px 14px;border-radius:8px;font-size:13px;line-height:1.55}
 .bolt-edit-mailcheck svg{flex:none;margin-top:2px}
 .bolt-edit-mailcheck strong{display:block;margin-bottom:2px}
-.bolt-edit-mailcheck.is-ok{background:#f5f0ff;color:var(--bolt-edit-ink)}
+.bolt-edit-mailcheck.is-ok{background:#eef1f7;color:var(--bolt-edit-ink)}
 .bolt-edit-mailcheck.is-missing{background:#fcf6e6;color:#6b4300}
 .bolt-edit-wrap .bolt-edit-mailcheck__test{margin-left:auto;background:#fff;font:inherit;font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer}
 .bolt-edit-card .bolt-edit-notify__empty{margin:12px 0 0;color:var(--bolt-edit-muted);font-size:13px}

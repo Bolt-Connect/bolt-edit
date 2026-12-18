@@ -36,7 +36,7 @@ final class Bolt_Edit_Admin_Get_Started {
 	 * @return void
 	 */
 	public static function render() {
-		$site_line         = sprintf( /* translators: %s: the address of this website */ __( 'Website: %s. Work on it through your MCP connection to this website. If you are not connected to it, stop and tell me.', 'bolt-edit' ), home_url( '/' ) );
+		$site_line         = sprintf( /* translators: %s: the address of this website */ __( 'Website: %s. Build the theme on this website itself, through your MCP connection to it. Write every theme file, template and asset to the website through that connection. Do not write theme files to any folder on my computer, not even the folder you are working in. If you are not connected to the website, or cannot write to it, stop and tell me instead of saving the files locally.', 'bolt-edit' ), home_url( '/' ) );
 		$prompt_intro      = __( 'We are going to build a custom WordPress theme that works with the Bolt Edit plugin. Bolt Edit has specific theme-building instructions that you must follow throughout the project. Read the complete instructions first with the bolt-edit/get-instructions ability. It returns all instructions, including any that the site owner added, and those additions win when they conflict. If you cannot reach the ability, stop and tell me.', 'bolt-edit' );
 		$idea_prompt       = implode(
 			"\n\n",
@@ -52,7 +52,7 @@ final class Bolt_Edit_Admin_Get_Started {
 			array(
 				$site_line,
 				$prompt_intro,
-				__( 'I am providing an existing HTML design. That can be a single HTML file, an HTML prototype with separate CSS, JavaScript, fonts and images, or a whole folder of files. Use everything I provide and convert it into a maintainable custom WordPress theme by following the Bolt Edit instructions.', 'bolt-edit' ),
+				__( 'I am providing an existing HTML design. That can be a single HTML file, an HTML prototype with separate CSS, JavaScript, fonts and images, or a whole folder of files. Use everything I provide and convert it into a maintainable custom WordPress theme by following the Bolt Edit instructions. My HTML files are source material: only read them, and never save the theme or any converted files in the folder they are in.', 'bolt-edit' ),
 				__( 'HTML files or folder location:', 'bolt-edit' ),
 			)
 		);

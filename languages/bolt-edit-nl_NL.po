@@ -1,9 +1,9 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Bolt Edit 1.4.0\n"
+"Project-Id-Version: Bolt Edit 1.4.5\n"
 "Report-Msgid-Bugs-To: https://github.com/Bolt-Connect/bolt-edit/issues\n"
-"POT-Creation-Date: 2026-12-11 14:41+0000\n"
-"PO-Revision-Date: 2026-12-11 14:41+0000\n"
+"POT-Creation-Date: 2026-12-18 11:14+0000\n"
+"PO-Revision-Date: 2026-12-18 11:14+0000\n"
 "Language: nl_NL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -418,7 +418,7 @@ msgstr "Bonen kopen"
 #. translators: %s: the address of this website
 #: includes/admin/class-bolt-edit-admin-get-started.php:39
 #, php-format
-msgid "Website: %s. Work on it through your MCP connection to this website. If you are not connected to it, stop and tell me."
+msgid "Website: %s. Build the theme on this website itself, through your MCP connection to it. Write every theme file, template and asset to the website through that connection. Do not write theme files to any folder on my computer, not even the folder you are working in. If you are not connected to the website, or cannot write to it, stop and tell me instead of saving the files locally."
 msgstr ""
 
 #: includes/admin/class-bolt-edit-admin-get-started.php:40
@@ -434,7 +434,7 @@ msgid "Website idea or design brief:"
 msgstr ""
 
 #: includes/admin/class-bolt-edit-admin-get-started.php:55
-msgid "I am providing an existing HTML design. That can be a single HTML file, an HTML prototype with separate CSS, JavaScript, fonts and images, or a whole folder of files. Use everything I provide and convert it into a maintainable custom WordPress theme by following the Bolt Edit instructions."
+msgid "I am providing an existing HTML design. That can be a single HTML file, an HTML prototype with separate CSS, JavaScript, fonts and images, or a whole folder of files. Use everything I provide and convert it into a maintainable custom WordPress theme by following the Bolt Edit instructions. My HTML files are source material: only read them, and never save the theme or any converted files in the folder they are in."
 msgstr ""
 
 #: includes/admin/class-bolt-edit-admin-get-started.php:56

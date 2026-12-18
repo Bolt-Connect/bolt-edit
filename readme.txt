@@ -4,7 +4,7 @@ Tags: frontend editing, ai, custom theme, content editing, client editing
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.4.0
+Stable tag: 1.4.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -34,7 +34,7 @@ It is made for custom WordPress themes built by an AI coding agent such as Codex
 * **Regular pages:** edit texts, buttons and images in block editor pages of an existing website. Off by default.
 * **Templates:** see every template of the theme and where it is used
 * **Change log:** who changed what, where and when, with before and after
-* Works with your SEO plugin: Rank Math, Yoast SEO and SEOPress get the text of your real pages for their content checks, also when you install them later
+* Works with your SEO plugin: Rank Math, Yoast SEO, SEOPress and All in One SEO get the text of your real pages for their content checks, also when you install them later
 
 **Good to know**
 
@@ -84,6 +84,13 @@ Yes. Each field has a stable ID, and a saved value always wins over the theme's 
 Bolt Edit updates through GitHub releases and shows up in the normal WordPress plugin updates. Use **Bolt Edit → Features → Plugin updates → Check for updates** to check right away. Updates keep your content, comments and settings.
 
 == Changelog ==
+
+= 1.4.5 =
+* New: All in One SEO now also gets the text of the rendered page in its content analysis, like Rank Math, Yoast SEO and SEOPress. Nothing is saved in the All in One SEO settings.
+* Improved: SEO plugins now get the rendered page text on every published page, also when the editor holds a long text. The editor text is left out of that page text, so nothing is counted twice. The 300-word limit is gone.
+* Improved: the checks at the end of the AI instructions also cover contrast, form labels and icon button names.
+* Improved: flexible sections no longer need ACF Pro or Secure Custom Fields. By default the agent builds them with its own fields, and only uses Flexible Content when ACF Pro or Secure Custom Fields is already active.
+* Improved: the starter prompts say that the theme is built on the website through the MCP connection, never in a folder on your computer. Your HTML files are only read.
 
 = 1.4.0 =
 * New: access is now set per person instead of per role. Each person gets four switches: Edit content, Comment, Focus mode and Dev mode. Administrators are always on the list and can always edit and comment.

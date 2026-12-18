@@ -4,7 +4,7 @@
  *
  * Bolt Edit has no SEO fields of its own: the SEO plugin of the site owns titles, descriptions and tags.
  * Bolt Edit pages keep their content in the theme, so `post_content` is empty and the content analysis of
- * Rank Math, Yoast SEO and SEOPress sees an empty page. This class gives those plugins the text of the rendered page
+ * Rank Math, Yoast SEO, SEOPress and All in One SEO sees an empty page. This class gives those plugins the text of the rendered page
  * in the editor, also when the SEO plugin is installed later. It only runs in the editor, so visitors and
  * the front end never depend on it.
  *
@@ -29,6 +29,7 @@ final class Bolt_Edit_SEO {
 		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'enqueue' ), 99 );
 		add_action( 'bolt_edit_saved', array( __CLASS__, 'flush' ) );
 		add_action( 'save_post', array( __CLASS__, 'flush' ) );
+		add_action( 'template_redirect', array( __CLASS__, 'skip_editor_text' ) );
 
 		// SEOPress counts the words of a page on the server, so it gets the page text through its own filter.
 		add_filter( 'seopress_content_analysis_word_count_content', array( __CLASS__, 'seopress_content' ), 10, 2 );
@@ -93,8 +94,9 @@ final class Bolt_Edit_SEO {
 
 		$rank_math = defined( 'RANK_MATH_VERSION' );
 		$yoast     = defined( 'WPSEO_VERSION' );
+		$aioseo    = defined( 'AIOSEO_VERSION' );
 
-		if ( ! $rank_math && ! $yoast ) {
+		if ( ! $rank_math && ! $yoast && ! $aioseo ) {
 			return;
 		}
 
@@ -117,6 +119,38 @@ final class Bolt_Edit_SEO {
 			wp_enqueue_script( 'bolt-edit-seo-yoast' );
 			wp_add_inline_script( 'bolt-edit-seo-yoast', $data . self::yoast_script() );
 		}
+
+		if ( $aioseo ) {
+			self::aioseo( get_post()->post_type, $html );
+		}
+	}
+
+	/**
+	 * All in One SEO adds the value of page elements named in its Custom Fields setting to its analysis.
+	 * Bolt Edit prints the page text in a hidden textarea and adds that one name to the setting, only in the
+	 * editor data on this page. Nothing is saved in the All in One SEO settings.
+	 *
+	 * @param string $post_type Post type being edited.
+	 * @param string $html      Page text.
+	 * @return void
+	 */
+	private static function aioseo( $post_type, $html ) {
+		$js = '( function () { var a = window.aioseo, t = ' . wp_json_encode( $post_type ) . ', p = a && a.dynamicOptions && a.dynamicOptions.searchAppearance && a.dynamicOptions.searchAppearance.postTypes;'
+			. ' if ( ! p || ! p[ t ] ) { return; } var c = p[ t ].customFields || "";'
+			. ' if ( -1 === c.indexOf( "bolt-edit-seo-text" ) ) { p[ t ].customFields = ( c ? c + "\n" : "" ) + "bolt-edit-seo-text"; } }() );';
+
+		foreach ( array_keys( wp_scripts()->registered ) as $handle ) {
+			if ( 0 === strpos( $handle, 'aioseo/' ) && false !== strpos( (string) wp_scripts()->get_data( $handle, 'data' ), 'var aioseo ' ) ) {
+				wp_add_inline_script( $handle, $js, 'before' );
+			}
+		}
+
+		add_action(
+			'admin_footer',
+			static function () use ( $html ) {
+				echo '<textarea id="bolt-edit-seo-text" hidden aria-hidden="true" tabindex="-1">' . esc_textarea( $html ) . '</textarea>';
+			}
+		);
 	}
 
 	/**
@@ -132,20 +166,6 @@ final class Bolt_Edit_SEO {
 		}
 
 		if ( ! current_user_can( 'edit_post', $post->ID ) ) {
-			return '';
-		}
-
-		// Pages with no editor text always get the bridge. Pages with only a short description (properties, team members, products) get it too,
-		// because the real content lives in the theme. Pages with a full article in the editor keep their own text.
-		$editor_words = str_word_count( wp_strip_all_tags( (string) $post->post_content ) );
-
-		/**
-		 * The most editor words a page can have and still get the rendered page text. Default 300.
-		 *
-		 * @param int     $max_words Word limit.
-		 * @param WP_Post $post      The page being edited.
-		 */
-		if ( $editor_words > (int) apply_filters( 'bolt_edit_seo_bridge_max_words', 300, $post ) ) {
 			return '';
 		}
 
@@ -235,8 +255,12 @@ final class Bolt_Edit_SEO {
 			return (string) $cached;
 		}
 
+		// The token tells the page to leave out the editor text, which the SEO plugin already reads itself. It also skips page caches.
+		$token = strtolower( wp_generate_password( 24, false ) );
+		set_transient( 'bolt_edit_seo_token_' . $post->ID, $token, 60 );
+
 		$response = wp_remote_get(
-			get_permalink( $post ),
+			add_query_arg( 'bolt_edit_seo', $token, get_permalink( $post ) ),
 			array(
 				'timeout'     => 10,
 				'redirection' => 3,
@@ -254,6 +278,29 @@ final class Bolt_Edit_SEO {
 		set_transient( $key, $html, '' === $html ? 60 : self::CACHE_TIME );
 
 		return $html;
+	}
+
+	/**
+	 * When Bolt Edit reads the page for an SEO plugin, leave out the post's editor text: the SEO plugin
+	 * already reads that itself, so it would be counted twice. Only with a valid one-time token.
+	 *
+	 * @return void
+	 */
+	public static function skip_editor_text() {
+		$id    = (int) get_queried_object_id();
+		$token = isset( $_GET['bolt_edit_seo'] ) ? sanitize_key( wp_unslash( $_GET['bolt_edit_seo'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+
+		if ( ! $id || '' === $token || ! hash_equals( (string) get_transient( 'bolt_edit_seo_token_' . $id ), $token ) ) {
+			return;
+		}
+
+		add_filter(
+			'the_content',
+			static function ( $content ) use ( $id ) {
+				return get_the_ID() === $id ? '' : $content;
+			},
+			PHP_INT_MAX
+		);
 	}
 
 	/**
